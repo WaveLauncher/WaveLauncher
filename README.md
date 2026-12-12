@@ -2,9 +2,6 @@
 
 <img src="README/title.png" alt="Wave Launcher" width="1000">
 
-**A controller-first Android launcher inspired by the PlayStation 3 XrossMediaBar.**
-
-
 <p>
 <a href="https://github.com/WaveLauncher/WaveLauncher/releases"><img src="https://img.shields.io/github/downloads/WaveLauncher/WaveLauncher/total?label=downloads&style=for-the-badge&color=085e5e&labelColor=black" alt="Downloads"></a>&nbsp;
 <a href="https://discord.gg/AFhRYrrUne"><img src="https://img.shields.io/discord/1494750423297560606?label=discord&logo=discord&logoColor=white&style=for-the-badge&color=5865F2&labelColor=black" alt="Discord"></a>&nbsp;
@@ -16,86 +13,60 @@
 
 ---
 
-## About
-
-Wave Launcher is an Android-based interface built around the design of the XrossMediaBar (XMB/PS3). It supports personal game libraries, rich metadata scraping, trophy tracking and controller-friendly multimedia playback.
+Wave Launcher brings an XMB-inspired visual shell to Android, with a focus on **gamepad-friendly navigation** and a personal library for games, apps, and multimedia. Choose a visual shell, make it your own with themes and backgrounds, and keep your collection and activity together in one place.
 
 > [!NOTE]
-> Wave Launcher is a **frontend**, not an emulator. Install and configure the emulators you want to use separately.
+> Wave Launcher is a **frontend**, not an emulator. It does not include games, BIOS files, or emulators. Install and configure any emulators and provide your own legally obtained game files.
 
-## Showcase
+## Screenshots
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="README/home.png" alt="Wave Launcher home screen" width="100%">
-      <br><strong>Home & Libraries</strong>
-      <br><sub>Enjoy your library, with collections, favorites, playtime tracking and your very own layout.</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="README/scraper.png" alt="Metadata scraper" width="100%">
-      <br><strong>Metadata Scraping</strong>
-      <br><sub>Scrape artwork, descriptions, covers, sounds, and more from multiple sources.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="README/retroachievements.png" alt="RetroAchievements integration" width="100%">
-      <br><strong>Achievements</strong>
-      <br><sub>Track your progress on your trophy-hunting journey easily.</sub>
-    </td>
-    <td align="center">
-      <img src="README/change_color.png" alt="Wallpaper color customization" width="100%">
-      <br><strong>Customization</strong>
-      <br><sub>Shape the look and feel of your launcher with custom wallpapers, colors, fonts, sounds, and interface scale.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="README/settings.png" alt="Wave Launcher settings" width="100%">
-      <br><strong>Settings</strong>
-      <br><sub>Fine-tune your setup, connect your accounts, and keep control of how Wave Launcher behaves, to match YOU.</sub>
-    </td>
-    <td align="center">
-      <img src="README/software_update.png" alt="Software Updater" width="100%">
-      <br><strong>Software Updater</strong>
-      <br><sub>Keep Wave Launcher updated, import from Obtainium, and download the standard or dual-screen RJNY emulation packs.</sub>
-    </td>
-  </tr>
+<a href="README/website-theme-settings.webp"><img align="left" width="40%" src="README/website-theme-settings.webp" alt="Theme Settings selected in the XMB with a LittleBigPlanet theme"></a>
+<strong>Theme Settings</strong><br>
+Change the visual shell, themes, background and UI from the launcher’s settings.
+<br clear="left">
 
-  <tr>
-    <td align="center">
-      <img src="README/activity_overview.png" alt="Activity overview" width="100%">
-      <br><strong>Activity Overview</strong>
-      <br><sub>Understand your playtime with session summaries, game breakdowns, weekly activity, and streak tracking.</sub>
-    </td>
-    <td align="center">
-      <img src="README/video-player.png" alt="Video player" width="100%">
-      <br><strong>Media</strong>
-      <br><sub>Enjoy your videos, music, and photos with controller-friendly playback that fits perfectly into XMB.</sub>
-    </td>
-  </tr>
-</table>
+<a href="README/website-scrapers.webp"><img align="left" width="40%" src="README/website-scrapers.webp" alt="Scraper sources list with Steam selected"></a>
+<strong>Scrapers</strong><br>
+Choose where Wave Launcher finds game artwork, metadata, and jingles.
+<br clear="left">
 
-<div align="left">
+<a href="README/website-activity-overview.webp"><img align="left" width="40%" src="README/website-activity-overview.webp" alt="Activity Overview showing playtime totals, session statistics and playtime by game"></a>
+<strong>Activity Overview</strong><br>
+Total playtime, sessions, average and longest session, streak, and a breakdown of playtime by game.
+<br clear="left">
+
+<a href="README/website-trophy-collection.webp"><img align="left" width="40%" src="README/website-trophy-collection.webp" alt="Trophy Collection showing trophy progress for a game"></a>
+<strong>Trophy Collection</strong><br>
+Browse trophies across your games and track your progress toward completing each collection.
+<br clear="left">
+
+<a href="README/website-music.webp"><img align="left" width="40%" src="README/website-music.webp" alt="Wave Launcher Music playlists showing album artwork and track counts"></a>
+<strong>Music, Video & Photos</strong><br>
+Play music in the background, watch video with full controller support and audio or subtitle track selection, and browse photos in a slideshow. Playlists and network media servers are supported too.
+<br clear="left">
+
+<a href="README/website-es-de.webp"><img align="left" width="40%" src="README/website-es-de.webp" alt="ES-DE inventory showing games found in the selected ROM folder"></a>
+<strong>ES-DE Migration</strong><br>
+Review the ES-DE inventory and choose a ROM folder before importing.
+<br clear="left">
 
 ## Install & Updates
 
-Download the latest APK from the [Releases page](https://github.com/WaveLauncher/WaveLauncher/releases/latest) and install it on your Android device. For future updates, open **Settings 🡲 Software Update** in the app. The updater can check for and install new Wave Launcher releases, while also helping you import supported software sources and install or update emulators via your own Obtainium JSON or the RJNY Emulation Pack.
+Download the latest APK from the [Releases page](https://github.com/WaveLauncher/WaveLauncher/releases/latest) and install it on your Android device. For future updates, open **Settings 🡲 System Updates** in the app. The updater can check for and install new Wave Launcher releases.
   
 ## Features
 
 ### Controller & Navigation
 
 - XMB-style navigation designed around gamepads and touch.
-- Support for PlayStation, Xbox, Nintendo, and virtual controllers.
+- Support for PlayStation, Xbox and Nintendo controllers.
 - Controller-specific prompts, customizable button layouts, AB / XY swapping, and a gamepad-friendly on-screen keyboard.
 - On-Screen Controller for devices that do not have a physical controller.
 
 ### Game Libraries
 
-- Organize platforms, collections, favorites, recently played games.
-- Connect multiple cards, storage mediums and directories, and hotswap between them.
+- Organize platforms, collections, favorites and recently played games.
+- Connect multiple SD cards, storage mediums and directories, and hotswap between them.
 - Storage labels, icons, hot-swap support, and external-storage autorun.inf support.
 - Per-platform and per-game emulator assignments.
 
@@ -107,7 +78,7 @@ Download the latest APK from the [Releases page](https://github.com/WaveLauncher
 
 ### Media & Customization
 
-- Controller-friendly video, music, and photo playback.
+- Built in players/viewers for video, music, and photos.
 - Background music, coldboot sounds, and separate volume controls.
 - Wallpaper styles, color customization, brightness controls, and custom fonts.
 - Interface scaling, text sizing, status bar options, boot logos, and custom UI sounds.
@@ -115,15 +86,25 @@ Download the latest APK from the [Releases page](https://github.com/WaveLauncher
 ### Device Integration
 
 - Dual-screen layouts with per-screen orientation, app placement, screen swapping, and docked mode.
-- Android app discovery with clear separation between games, emulators, and apps.
-- Encrypted FTPS file sharing for moving files to and from a device.
-- HTTPS Wave Portal for managing supported launcher content from a browser (experimental).
+- Wave Workspace, a web server that allows you to browse your device files and create and live-test themes.
 - Quick first-run setup, custom paths, and existing-file detection.
+- Migrate from ES-DE or start fresh.
 
 
 ### Metadata Sources
 
-[SteamGridDB](https://www.steamgriddb.com/) · [ScreenScraper](https://www.screenscraper.fr/) · [RetroAchievements](https://retroachievements.org/) · [Hasheous](https://hasheous.org/) · [Google Play](https://play.google.com/)
+- **ScreenScraper:** https://www.screenscraper.fr/ - Requires Account
+- **SteamGridDB:** https://www.steamgriddb.com/ - Requires API Key
+- **RetroAchievements:** https://retroachievements.org/ - Requires Account and Web API Key
+- **Hasheous:** https://hasheous.org/
+- **iiDB:** https://accounts.iisu.network/ Requires API Key
+- **Google Play:** https://play.google.com/store/games
+- **TheGamesDB:** https://thegamesdb.net/ - Requires API Key
+- **IGDB:** https://www.igdb.com/ - Requires Twitch Client ID and Client Secret
+- **LaunchBox:** https://gamesdb.launchbox-app.com/
+- **Steam:** https://store.steampowered.com/
+- **Game Asset Scraper:** Scrapes Android, PSP, PSP Minis, PS3, Nintendo DS, Nintendo DSi, DSiWare, and Nintendo 3DS game media
+- **Jingles:** Community-provided Cocoon Jingles provides short sounds for games
 
 ### Third-Party Licenses
 
