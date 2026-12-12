@@ -1,0 +1,129 @@
+{
+  "platform": {
+    "id": "nintendoswitch2",
+    "shortname": "SWITCH 2",
+    "name": "Nintendo Switch 2",
+    "folderNames": [
+      "nintendo switch 2",
+      "switch 2",
+      "switch2",
+      "nintendoswitch2",
+      "sw2",
+      "ns2"
+    ],
+    "extensions": [
+      ".xci",
+      ".nsp",
+      ".nca",
+      ".nro",
+      ".nsz",
+      ".xcz",
+      ".nup"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 0,
+    "retroAchievementIds": []
+  },
+  "androidEmulators": [
+    {
+      "id": "switch2.dev.eglantine.eglantine",
+      "name": "Eglantine",
+      "package": "dev.eglantine.eglantine",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xci",
+        ".nsp",
+        ".nca",
+        ".nro",
+        ".nsz",
+        ".xcz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eglantine.eglantine/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xci|nsp|nca|nro|nsz|xcz)$"
+    },
+    {
+      "id": "switch2.com.antutu.ABenchMark.eglantine",
+      "name": "Eglantine (AnTuTu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xci",
+        ".nsp",
+        ".nca",
+        ".nro",
+        ".nsz",
+        ".xcz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xci|nsp|nca|nro|nsz|xcz)$"
+    },
+    {
+      "id": "switch2.dev.eden.eden_emulator",
+      "name": "Eden",
+      "package": "dev.eden.eden_emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xci",
+        ".nsp",
+        ".nca",
+        ".nro",
+        ".nsz",
+        ".xcz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xci|nsp|nca|nro|nsz|xcz)$"
+    },
+    {
+      "id": "switch2.dev.bananative.android",
+      "name": "Banana Native",
+      "package": "dev.bananative.android",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nup"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.bananative.android/dev.bananative.android.Launch\n  -e game {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nup)$"
+    },
+    {
+      "id": "switch2.dev.nxnative.android",
+      "name": "Banana Native (Test)",
+      "package": "dev.nxnative.android",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nup"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.nxnative.android/dev.nxnative.android.Launch\n  -e game {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nup)$"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "platform": {
+    "id": "macintosh",
+    "shortname": "MAC",
+    "name": "Apple Macintosh",
+    "folderNames": [
+      "apple macintosh",
+      "macintosh",
+      "apple - macintosh"
+    ],
+    "extensions": [
+      ".dsk",
+      ".game",
+      ".img",
+      ".7z",
+      ".zip",
+      ".hfv",
+      ".iso"
+    ],
+    "screenScraperId": 146,
+    "retroAchievementIds": [73]
+  },
+  "androidEmulators": [
+    {
+      "id": "macintosh.standalone.basilisk2",
+      "name": "Basilisk II",
+      "package": "com.blairstephan.basilisk2",
+      "packageCandidates": [
+        "com.blairstephan.basilisk2/.BasiliskActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dsk",
+        ".img",
+        ".hfv",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.blairstephan.basilisk2/.BasiliskActivity -a android.intent.action.VIEW -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dsk|img|hfv|iso)$"
+    },
+    {
+      "id": "macintosh.standalone.mame4droid",
+      "name": "MAME4droid (0.139u1)",
+      "package": "com.seleuco.mame4droid",
+      "packageCandidates": [
+        "com.seleuco.mame4droid/.MAME4droid"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".zip",
+        ".7z",
+        ".dsk",
+        ".img"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.seleuco.mame4droid/.MAME4droid -a android.intent.action.VIEW -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z|dsk|img)$"
+    },
+    {
+      "id": "macintosh.standalone.mame4droid2024",
+      "name": "MAME4droid (0.261)",
+      "package": "com.seleuco.mame4d2024",
+      "packageCandidates": [
+        "com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".zip",
+        ".7z",
+        ".dsk",
+        ".img"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid -a android.intent.action.VIEW -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z|dsk|img)$"
+    },
+    {
+      "id": "macintosh.ra.mame",
+      "name": "MAME",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mame_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip",
+        ".7z",
+        ".dsk",
+        ".img"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mame_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z|dsk|img)$"
+    },
+    {
+      "id": "macintosh.ra.mess",
+      "name": "MESS",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".dsk",
+        ".img",
+        ".hfv",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dsk|img|hfv|zip)$"
+    },
+    {
+      "id": "macintosh.ra32.mame",
+      "name": "MAME (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mame_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip",
+        ".7z",
+        ".dsk",
+        ".img"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mame_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z|dsk|img)$"
+    },
+    {
+      "id": "macintosh.ra32.mess",
+      "name": "MESS (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".dsk",
+        ".img",
+        ".hfv",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dsk|img|hfv|zip)$"
+    },
+    {
+      "id": "macintosh.ra64.mame",
+      "name": "MAME (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mame_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip",
+        ".7z",
+        ".dsk",
+        ".img"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mame_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z|dsk|img)$"
+    },
+    {
+      "id": "macintosh.ra64.mess",
+      "name": "MESS (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".dsk",
+        ".img",
+        ".hfv",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dsk|img|hfv|zip)$"
+    }
+  ]
+}

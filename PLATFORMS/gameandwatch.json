@@ -1,0 +1,139 @@
+{
+  "platform": {
+    "id": "gameandwatch",
+    "shortname": "GAMEANDWATCH",
+    "name": "Game & Watch",
+    "folderNames": [
+      "game & watch",
+      "gameandwatch",
+      "nintendo game and watch",
+      "gw",
+      "nintendo - game & watch"
+    ],
+    "extensions": [
+      ".7z",
+      ".mgw",
+      ".zip"
+    ],
+    "screenScraperId": 52,
+    "retroAchievementIds": [
+      56
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "gw.ra.gw",
+      "name": "GW",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/gw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".mgw"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/gw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:mgw|zip|7z)$"
+    },
+    {
+      "id": "gw.ra.mamemess",
+      "name": "MESS",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mamemess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mamemess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z)$"
+    },
+    {
+      "id": "gw.ra64.gw",
+      "name": "GW (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/gw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".mgw"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/gw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:mgw|zip|7z)$"
+    },
+    {
+      "id": "gw.ra64.mamemess",
+      "name": "MESS (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mamemess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mamemess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z)$"
+    },
+    {
+      "id": "gw.ra32.gw",
+      "name": "GW (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/gw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".mgw"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/gw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:mgw|zip|7z)$"
+    },
+    {
+      "id": "gw.ra32.mamemess",
+      "name": "MESS (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mamemess_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mamemess_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:zip|7z)$"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "platform": {
+    "id": "archimedes",
+    "shortname": "ARCHIMEDES",
+    "name": "Acorn Archimedes",
+    "folderNames": [
+      "acorn archimedes",
+      "archimedes",
+      "acorn - archimedes"
+    ],
+    "extensions": [
+      ".1dd",
+      ".360",
+      ".7z",
+      ".adf",
+      ".adl",
+      ".adm",
+      ".ads",
+      ".apd",
+      ".bbc",
+      ".chd",
+      ".cqi",
+      ".cqm",
+      ".d77",
+      ".d88",
+      ".dfi",
+      ".dsd",
+      ".dsk",
+      ".hfe",
+      ".ima",
+      ".imd",
+      ".img",
+      ".ipf",
+      ".jfd",
+      ".mfi",
+      ".mfm",
+      ".msa",
+      ".ssd",
+      ".st",
+      ".td0",
+      ".ufi",
+      ".zip"
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "archimedes.retroarch.archimedes",
+      "name": "Archimedes",
+      "package": "com.retroarch",
+      "packageCandidates": [
+        "com.retroarch/.browser.retroactivity.RetroActivityFuture"
+      ],
+      "corePaths": [
+        "libretro/archimedes_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".adf",
+        ".adl",
+        ".adm",
+        ".ads",
+        ".apd",
+        ".dsd",
+        ".dsk",
+        ".hfe",
+        ".img",
+        ".ipf",
+        ".ssd",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-e LIBRETRO {corePath}\n  -e ROM {file.path}\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:adf|adl|adm|ads|apd|dsd|dsk|hfe|img|ipf|ssd|7z|zip)$"
+    },
+    {
+      "id": "archimedes.retroarch64.archimedes",
+      "name": "Archimedes (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [
+        "com.retroarch.aarch64/.browser.retroactivity.RetroActivityFuture"
+      ],
+      "corePaths": [
+        "libretro/archimedes_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".adf",
+        ".adl",
+        ".adm",
+        ".ads",
+        ".apd",
+        ".dsd",
+        ".dsk",
+        ".hfe",
+        ".img",
+        ".ipf",
+        ".ssd",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-e LIBRETRO {corePath}\n  -e ROM {file.path}\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:adf|adl|adm|ads|apd|dsd|dsk|hfe|img|ipf|ssd|7z|zip)$"
+    },
+    {
+      "id": "archimedes.retroarch32.archimedes",
+      "name": "Archimedes (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [
+        "com.retroarch.ra32/.browser.retroactivity.RetroActivityFuture"
+      ],
+      "corePaths": [
+        "libretro/ra32/archimedes_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".adf",
+        ".adl",
+        ".adm",
+        ".ads",
+        ".apd",
+        ".dsd",
+        ".dsk",
+        ".hfe",
+        ".img",
+        ".ipf",
+        ".ssd",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-e LIBRETRO {corePath}\n  -e ROM {file.path}\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:adf|adl|adm|ads|apd|dsd|dsk|hfe|img|ipf|ssd|7z|zip)$"
+    }
+  ]
+}

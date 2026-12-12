@@ -1,0 +1,24 @@
+{
+  "platform": {
+    "id": "linux",
+    "shortname": "LINUX",
+    "name": "Linux",
+    "folderNames": [
+      "applications",
+      "linux"
+    ],
+    "extensions": [
+      ".desktop"
+    ]
+  },
+  "folder": {
+    "id": "linux_folder",
+    "platformId": "linux",
+    "displayName": "Linux",
+    "iconPath": "platforms/image/linux",
+    "description": "auto",
+    "scrapeAction": true,
+    "rootMatch": "all",
+    "source": "host-apps"
+  }
+}

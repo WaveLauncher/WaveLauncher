@@ -1,0 +1,105 @@
+{
+  "platform": {
+    "id": "virtualboy",
+    "shortname": "VBOY",
+    "name": "Virtual Boy",
+    "folderNames": [
+      "nintendo virtual boy",
+      "virtual boy",
+      "virtualboy",
+      "vb",
+      "nintendo - virtual boy"
+    ],
+    "extensions": [
+      ".7z",
+      ".bin",
+      ".vb",
+      ".vboy",
+      ".zip"
+    ],
+    "screenScraperId": 11,
+    "retroAchievementIds": [
+      28
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "virtualboy.com.simongellis.vvb",
+      "name": "vvs",
+      "package": "com.simongellis.vvb",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n com.simongellis.vvb/com.simongellis.vvb.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*).(?:vb|zip)$"
+    },
+    {
+      "id": "virtualboy.ra.mednafen_vb",
+      "name": "Beetle VB",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_vb_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".vb",
+        ".vboy"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mednafen_vb_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|vb|vboy|zip|7z)$"
+    },
+    {
+      "id": "virtualboy.ra32.mednafen_vb",
+      "name": "Beetle VB (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_vb_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".vb",
+        ".vboy"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_vb_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|vb|vboy|zip|7z)$"
+    },
+    {
+      "id": "virtualboy.ra64.mednafen_vb",
+      "name": "Beetle VB (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_vb_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".vb",
+        ".vboy"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_vb_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|vb|vboy|zip|7z)$"
+    }
+  ]
+}

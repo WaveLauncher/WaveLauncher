@@ -1,0 +1,205 @@
+{
+  "platform": {
+    "id": "supergrafx",
+    "shortname": "SUPERGRAFX",
+    "name": "NEC SuperGrafx",
+    "folderNames": [
+      "nec supergrafx",
+      "supergrafx",
+      "sgfx",
+      "nec - pc engine supergrafx"
+    ],
+    "extensions": [
+      ".7z",
+      ".ccd",
+      ".chd",
+      ".cue",
+      ".m3u",
+      ".pce",
+      ".rom",
+      ".sgx",
+      ".toc",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 105,
+    "retroAchievementIds": [
+      8
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "supergrafx.com.PceEmu",
+      "name": "PceEmu",
+      "package": "com.PceEmu",
+      "packageCandidates": [
+        "com.PceEmu/com.imagine.BaseActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n com.PceEmu/com.imagine.BaseActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|m3u|pce|sgx|toc)$"
+    },
+    {
+      "id": "supergrafx.ra.mednafen_pce",
+      "name": "Beetle PCE",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_pce_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".pce",
+        ".sgx",
+        ".toc",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mednafen_pce_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|m3u|pce|sgx|toc|zip|7z)$"
+    },
+    {
+      "id": "supergrafx.ra.mednafen_supergrafx",
+      "name": "Beetle SuperGrafx",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_supergrafx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".pce",
+        ".sgx",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mednafen_supergrafx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|pce|sgx|zip|7z)$"
+    },
+    {
+      "id": "supergrafx.ra32.mednafen_pce",
+      "name": "Beetle PCE (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_pce_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".pce",
+        ".sgx",
+        ".toc",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pce_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|m3u|pce|sgx|toc|zip|7z)$"
+    },
+    {
+      "id": "supergrafx.ra32.mednafen_supergrafx",
+      "name": "Beetle SuperGrafx (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_supergrafx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".pce",
+        ".sgx",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_supergrafx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|pce|sgx|zip|7z)$"
+    },
+    {
+      "id": "supergrafx.ra64.mednafen_pce",
+      "name": "Beetle PCE (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".pce",
+        ".sgx",
+        ".toc",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pce_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|m3u|pce|sgx|toc|zip|7z)$"
+    },
+    {
+      "id": "supergrafx.ra64.mednafen_supergrafx",
+      "name": "Beetle SuperGrafx (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_supergrafx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".pce",
+        ".sgx",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_supergrafx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ccd|chd|cue|pce|sgx|zip|7z)$"
+    }
+  ]
+}

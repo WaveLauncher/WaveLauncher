@@ -1,0 +1,67 @@
+{
+  "platform": {
+    "id": "wiiu",
+    "shortname": "Wii U",
+    "name": "Nintendo Wii U",
+    "folderNames": [
+      "wiiu",
+      "nintendo wii u",
+      "nintendo - nintendo wii u"
+    ],
+    "extensions": [
+      ".wua",
+      ".rpx",
+      ".wud",
+      ".wux"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 18,
+    "retroAchievementIds": [
+      20
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "wiiu.info.cemu.Cemu",
+      "name": "CEMU",
+      "package": "info.cemu.cemu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".wua",
+        ".wud",
+        ".wux",
+        ".rpx"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n info.cemu.cemu/.emulation.EmulationActivity\n -d {file.uri}\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:wua|wud|wux|rpx)$"
+    },
+    {
+      "id": "wiiu.info.cemu.cemu.debug",
+      "name": "Cemu Fork",
+      "package": "info.cemu.cemu.debug",
+      "packageCandidates": [
+        "info.cemu.cemu.debug/info.cemu.cemu.emulation.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".wua",
+        ".wud",
+        ".wux",
+        ".rpx"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n info.cemu.cemu.debug/info.cemu.cemu.emulation.EmulationActivity\n -d {file.uri}\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:wua|wud|wux|rpx)$"
+    }
+  ]
+}

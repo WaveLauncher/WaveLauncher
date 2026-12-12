@@ -1,0 +1,56 @@
+{
+  "platform": {
+    "id": "flash",
+    "shortname": "FLASH",
+    "name": "Adobe Flash",
+    "folderNames": [
+      "adobe flash",
+      "flash",
+      "adobe - flash"
+    ],
+    "extensions": [
+      ".ruf",
+      ".swf"
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "flash.standalone.ruffle",
+      "name": "Ruffle",
+      "package": "rs.ruffle.ruffle",
+      "packageCandidates": [
+        "rs.ruffle.ruffle/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".swf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n rs.ruffle.ruffle/.MainActivity -a android.intent.action.VIEW -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:swf)$"
+    },
+    {
+      "id": "flash.standalone.swfplayer",
+      "name": "SWF Player",
+      "package": "com.swfplayer.swfplayer",
+      "packageCandidates": [
+        "com.swfplayer.swfplayer/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".swf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.swfplayer.swfplayer/.MainActivity -a android.intent.action.VIEW -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:swf)$"
+    }
+  ]
+}

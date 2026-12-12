@@ -1,0 +1,114 @@
+{
+  "platform": {
+    "id": "3do",
+    "shortname": "3DO",
+    "name": "3DO Interactive Multiplayer",
+    "folderNames": [
+      "3do",
+      "3do interactive multiplayer",
+      "3do - 3do interactive multiplayer"
+    ],
+    "extensions": [
+      ".7z",
+      ".bin",
+      ".chd",
+      ".cue",
+      ".iso",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "retroAchievementIds": [37]
+  },
+  "androidEmulators": [
+    {
+      "id": "3do.standalone.real3doplayer",
+      "name": "Real3DOPlayer",
+      "package": "ru.vastness.altmer.real3doplayer",
+      "packageCandidates": [
+        "ru.vastness.altmer.real3doplayer/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".iso",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n ru.vastness.altmer.real3doplayer/.MainActivity\n  -a android.intent.action.VIEW\n  -e cd {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|chd|cue|iso|7z|zip)$"
+    },
+    {
+      "id": "3do.ra.opera",
+      "name": "Opera",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/opera_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/opera_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:chd|cue|iso)$"
+    },
+    {
+      "id": "3do.ra64.opera",
+      "name": "Opera (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/opera_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/opera_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:chd|cue|iso)$"
+    },
+    {
+      "id": "3do.ra32.opera",
+      "name": "Opera (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/opera_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/opera_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:chd|cue|iso)$"
+    }
+  ]
+}

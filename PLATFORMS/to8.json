@@ -1,0 +1,49 @@
+{
+  "platform": {
+    "id": "to8",
+    "shortname": "TO8",
+    "name": "Thomson TO8",
+    "folderNames": [
+      "thomson to8",
+      "to8",
+      "thomson - to8"
+    ],
+    "extensions": [
+      ".7z",
+      ".fd",
+      ".k7",
+      ".m5",
+      ".m7",
+      ".rom",
+      ".sap",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+  },
+  "androidEmulators": [
+    {
+      "id": "to8.com.seleuco.mame4d2024",
+      "name": "MAME4droid Current",
+      "package": "com.seleuco.mame4d2024",
+      "packageCandidates": [
+        "com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".fd",
+        ".k7",
+        ".m5",
+        ".m7",
+        ".rom",
+        ".sap"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.seleuco.mame4d2024/com.seleuco.mame4droid.MAME4droid\n -a android.intent.action.VIEW\n -e cli_params -rompath '{file.dir}' -cart '{file.path}' -d to8",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:fd|k7|m5|m7|rom|sap)$"
+    }
+  ]
+}

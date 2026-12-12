@@ -1,0 +1,121 @@
+{
+  "platform": {
+    "id": "wonderswancolor",
+    "shortname": "WONDERSWANCOLOR",
+    "name": "WonderSwan Color",
+    "folderNames": [
+      "bandai wonderswan color",
+      "wonderswan color",
+      "wonderswan colour",
+      "wonderswancolor",
+      "wonderswancolour",
+      "ws",
+      "bandai - wonderswan color"
+    ],
+    "extensions": [
+      ".7z",
+      ".pc2",
+      ".ws",
+      ".wsc",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 46,
+    "screenScraperId": 46,
+    "retroAchievementIds": [48]
+  },
+  "androidEmulators": [
+    {
+      "id": "wsc.com.explusalpha.SwanEmu",
+      "name": "Swan.emu",
+      "package": "com.explusalpha.SwanEmu",
+      "packageCandidates": [
+        "com.explusalpha.SwanEmu/com.imagine.BaseActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".ws",
+        ".wsc",
+        ".pc2",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.explusalpha.SwanEmu/com.imagine.BaseActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n   -t application/zip",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ws|wsc|pc2|7z|zip)$"
+    },
+    {
+      "id": "wsc.ra.mednafen_wswan",
+      "name": "Beetle Cygne",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_wswan_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ws",
+        ".wsc",
+        ".pc2",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mednafen_wswan_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ws|wsc|pc2|7z|zip)$"
+    },
+    {
+      "id": "wsc.ra32.mednafen_wswan",
+      "name": "32 - Beetle Cygne (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_wswan_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ws",
+        ".wsc",
+        ".pc2",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_wswan_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ws|wsc|pc2|7z|zip)$"
+    },
+    {
+      "id": "wsc.ra64.mednafen_wswan",
+      "name": "64 - Beetle Cygne (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ws",
+        ".wsc",
+        ".pc2",
+        ".7z",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_wswan_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ws|wsc|pc2|7z|zip)$"
+    }
+  ]
+}
