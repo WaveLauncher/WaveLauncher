@@ -1,0 +1,192 @@
+{
+  "platform": {
+    "id": "atomiswave",
+    "shortname": "ATOMIS",
+    "name": "Sammy Atomiswave",
+    "folderNames": [
+      "atomiswave",
+      "atomis",
+      "sammy corporation atomiswave",
+      "sammy - atomiswave"
+    ],
+    "extensions": [
+      ".7z",
+      ".chd",
+      ".dat",
+      ".lst",
+      ".zip",
+      ".bin",
+      ".elf"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*(?<!bin)$"
+  },
+  "androidEmulators": [
+    {
+      "id": "atomiswave.io.recompiled.redream",
+      "name": "Redream",
+      "package": "io.recompiled.redream",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".bin",
+        ".cdi",
+        ".chd",
+        ".cue",
+        ".dat",
+        ".elf",
+        ".gdi",
+        ".iso",
+        ".lst",
+        ".m3u",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.recompiled.redream/.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|bin|cdi|chd|cue|dat|elf|gdi|iso|lst|m3u|zip)$"
+    },
+    {
+      "id": "atomiswave.com.reicast.emulator",
+      "name": "Reicast",
+      "package": "com.reicast.emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".chd",
+        ".dat",
+        ".lst",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.reicast.emulator/.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    },
+    {
+      "id": "atomiswave.com.flycast.emulator",
+      "name": "Flycast",
+      "package": "com.flycast.emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".chd",
+        ".dat",
+        ".lst",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.flycast.emulator/com.flycast.emulator.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    },
+    {
+      "id": "atomiswave.com.flycast.emulator.dev",
+      "name": "Flycast (Dev)",
+      "package": "com.flycast.emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".chd",
+        ".dat",
+        ".lst",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.flycast.emulator/com.flycast.emulator.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    },
+    {
+      "id": "atomiswave.ra.flycast",
+      "name": "Flycast",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/flycast_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cdi",
+        ".gdi",
+        ".chd",
+        ".cue",
+        ".bin",
+        ".elf",
+        ".zip",
+        ".7z",
+        ".lst",
+        ".dat",
+        ".m3u",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/flycast_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    },
+    {
+      "id": "atomiswave.ra64.flycast",
+      "name": "Flycast (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".chd",
+        ".dat",
+        ".lst",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    },
+    {
+      "id": "atomiswave.ra32.flycast",
+      "name": "Flycast (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/flycast_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".chd",
+        ".dat",
+        ".lst",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/flycast_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|chd|dat|lst|zip)$"
+    }
+  ]
+}

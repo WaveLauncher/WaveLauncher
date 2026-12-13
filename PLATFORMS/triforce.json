@@ -1,0 +1,221 @@
+{
+  "platform": {
+    "id": "triforce",
+    "shortname": "TRIFORCE",
+    "name": "NSN Triforce",
+    "folderNames": [
+      "namco-sega-nintendo triforce",
+      "triforce",
+      "nsntriforce",
+      "nsn triforce",
+      "nsn-triforce",
+      "nsn - triforce"
+    ],
+    "extensions": [
+      ".ciso",
+      ".dff",
+      ".dol",
+      ".elf",
+      ".gcm",
+      ".gcz",
+      ".iso",
+      ".json",
+      ".m3u",
+      ".rvz",
+      ".tgc",
+      ".wad",
+      ".wbfs",
+      ".wia",
+      ".7z",
+      ".zip"
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "triforce.standalone.dolphin",
+      "name": "Dolphin",
+      "package": "org.dolphinemu.dolphinemu",
+      "packageCandidates": [
+        "org.dolphinemu.dolphinemu/.ui.main.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".gcz",
+        ".iso",
+        ".gcm",
+        ".dol",
+        ".elf",
+        ".wad",
+        ".wbfs",
+        ".ciso",
+        ".rvz",
+        ".wia"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.dolphinemu/.ui.main.MainActivity\n  -a android.intent.action.MAIN\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:gcz|iso|gcm|dol|elf|wad|wbfs|ciso|rvz|wia)$"
+    },
+    {
+      "id": "triforce.com.joeyos.dolphinemu",
+      "name": "DolphinCS",
+      "package": "com.joeyos.dolphinemu",
+      "packageCandidates": [
+        "com.joeyos.dolphinemu/org.dolphinemu.dolphinemu.ui.main.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".gcz",
+        ".iso",
+        ".gcm",
+        ".dol",
+        ".elf",
+        ".wad",
+        ".wbfs",
+        ".ciso",
+        ".rvz",
+        ".wia"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.joeyos.dolphinemu/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.MAIN\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:gcz|iso|gcm|dol|elf|wad|wbfs|ciso|rvz|wia)$"
+    },
+    {
+      "id": "triforce.standalone.dolphin.debug",
+      "name": "Dolphin [Debug]",
+      "package": "org.dolphinemu.dolphinemu.debug",
+      "packageCandidates": [
+        "org.dolphinemu.dolphinemu.debug/org.dolphinemu.dolphinemu.ui.main.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".gcz",
+        ".iso",
+        ".gcm",
+        ".dol",
+        ".elf",
+        ".wad",
+        ".wbfs",
+        ".ciso",
+        ".rvz",
+        ".wia"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.dolphinemu.debug/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.MAIN\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:gcz|iso|gcm|dol|elf|wad|wbfs|ciso|rvz|wia)$"
+    },
+    {
+      "id": "triforce.ra.dolphin",
+      "name": "Dolphin",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/dolphin_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".json",
+        ".m3u",
+        ".rvz",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".wia",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/dolphin_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|json|m3u|rvz|tgc|wad|wbfs|wia|zip|7z)$"
+    },
+    {
+      "id": "triforce.ra64.dolphin",
+      "name": "Dolphin (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/dolphin_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".json",
+        ".m3u",
+        ".rvz",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".wia",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/dolphin_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|json|m3u|rvz|tgc|wad|wbfs|wia|zip|7z)$"
+    },
+    {
+      "id": "triforce.ra32.dolphin",
+      "name": "Dolphin (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/dolphin_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".json",
+        ".m3u",
+        ".rvz",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".wia",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/dolphin_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|json|m3u|rvz|tgc|wad|wbfs|wia|zip|7z)$"
+    }
+  ]
+}

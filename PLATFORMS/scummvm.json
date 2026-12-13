@@ -1,0 +1,117 @@
+{
+  "platform": {
+    "id": "scummvm",
+    "shortname": "SCUMMVM",
+    "name": "ScummVM",
+    "folderNames": [
+      "scummvm",
+      "scummvm game engine"
+    ],
+    "extensions": [
+      ".dpt",
+      ".scummvm",
+      ".sh",
+      ".svm"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+  },
+  "androidEmulators": [
+    {
+      "id": "scummvm.org.scummvm.scummvm",
+      "name": "ScummVM",
+      "package": "org.scummvm.scummvm",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.scummvm.scummvm/org.scummvm.scummvm.SplashActivity\n -a android.intent.action.MAIN\n -c android.intent.category.LAUNCHER\n -d {tags.scummvm_id}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt)$"
+    },
+    {
+      "id": "scummvm.org.scummvm.scummvm.debug",
+      "name": "ScummVM (Debug Build)",
+      "package": "org.scummvm.scummvm.debug",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.scummvm.scummvm.debug/org.scummvm.scummvm.SplashActivity\n -a android.intent.action.MAIN\n -c android.intent.category.LAUNCHER\n -d {tags.scummvm_id}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt)$"
+    },
+    {
+      "id": "scummvm.ra.scummvm",
+      "name": "ScummVM",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/scummvm_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".sh",
+        ".svm",
+        ".scummvm"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/scummvm_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:sh|svm|scummvm)$"
+    },
+    {
+      "id": "scummvm.ra64.scummvm",
+      "name": "ScummVM (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/scummvm_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".sh",
+        ".svm",
+        ".scummvm"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/scummvm_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:sh|svm|scummvm)$"
+    },
+    {
+      "id": "scummvm.ra32.scummvm",
+      "name": "ScummVM (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/scummvm_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".sh",
+        ".svm",
+        ".scummvm"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/scummvm_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:sh|svm|scummvm)$"
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "platform": {
+    "id": "n3ds",
+    "shortname": "N3DS",
+    "name": "Nintendo 3DS",
+    "folderNames": [
+      "3ds",
+      "n3ds",
+      "nintendo 3ds",
+      "nintendo - nintendo 3ds"
+    ],
+    "extensions": [
+      ".3ds",
+      ".3dsx",
+      ".7z",
+      ".app",
+      ".axf",
+      ".cci",
+      ".cia",
+      ".cxi",
+      ".elf",
+      ".lnk",
+      ".z3dsx",
+      ".zcci",
+      ".zcxi",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 17,
+    "retroAchievementIds": [
+      82
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "3ds.io.github.azaharplus.android",
+      "name": "Azahar Plus",
+      "package": "io.github.azaharplus.android",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".app",
+        ".cci",
+        ".cxi",
+        ".zcci",
+        ".zcxi"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.azaharplus.android/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+    },
+    {
+      "id": "3ds.azaharnew",
+      "name": "Azahar (New)",
+      "package": "org.azahar_emu.azahar",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".app",
+        ".cci",
+        ".cxi",
+        ".zcci",
+        ".zcxi"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.azahar_emu.azahar/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+    },
+    {
+      "id": "3ds.io.github.rfandango.azahar",
+      "name": "Azahar RF",
+      "package": "io.github.rfandango.azahar",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".app",
+        ".cci",
+        ".cxi",
+        ".zcci",
+        ".zcxi"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.rfandango.azahar/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+    },
+    {
+      "id": "3ds.azahar.debug",
+      "name": "Azahar (Debug)",
+      "package": "org.azahar_emu.azahar.debug",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".app",
+        ".cci",
+        ".cxi",
+        ".zcci",
+        ".zcxi"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.azahar_emu.azahar.debug/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+    },
+    {
+      "id": "3ds.io.github.borked3ds.android",
+      "name": "Borked 3DS",
+      "package": "io.github.borked3ds.android",
+      "packageCandidates": [
+        "io.github.borked3ds.android/.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.borked3ds.android/.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.citra.citra_emu",
+      "name": "Citra Nightly",
+      "package": "org.citra.citra_emu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.citra.citra_emu/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.citra.citra_emu.canary",
+      "name": "Citra Canary",
+      "package": "org.citra.citra_emu.canary",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.citra.citra_emu.canary/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.gamerytb.citra.canary",
+      "name": "Citra Enhanced",
+      "package": "org.gamerytb.citra.canary",
+      "packageCandidates": [
+        "org.gamerytb.citra.canary/org.citra.citra_emu.ui.main.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.gamerytb.citra.canary/org.citra.citra_emu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.cytrus.cytrus_emu",
+      "name": "Cytrus",
+      "package": "org.cytrus.cytrus_emu",
+      "packageCandidates": [
+        "org.cytrus.cytrus_emu/.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.cytrus.cytrus_emu/.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.gamerytb.lemonade.canary",
+      "name": "Lemonade Alpha",
+      "package": "org.gamerytb.lemonade.canary",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.gamerytb.lemonade.canary/org.citra.citra_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.io.github.lime3ds.android",
+      "name": "Lime 3DS",
+      "package": "io.github.lime3ds.android",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.lime3ds.android/.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.io.github.mandarine3ds.mandarine",
+      "name": "Mandarine",
+      "package": "io.github.mandarine3ds.mandarine",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.mandarine3ds.mandarine/.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.com.antutu.ABenchMark",
+      "name": "Citra (Antutu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.citra.emu.ui.EmulationActivity\n  -a android.intent.action.VIEW\n  -e GamePath {file.path}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.org.citra.emu",
+      "name": "Citra",
+      "package": "org.citra.emu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.citra.emu/org.citra.emu.ui.EmulationActivity\n  -a android.intent.action.VIEW\n  -e GamePath {file.path}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra.citra2018",
+      "name": "Citra 2018",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/citra2018_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/citra2018_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra.citra_canary",
+      "name": "Citra Canary",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/citra_canary_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/citra_canary_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra.citra",
+      "name": "Citra",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/citra_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/citra_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra.panda3ds",
+      "name": "Panda3ds",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/panda3ds_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/panda3ds_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra.azahar",
+      "name": "Azahar",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/azahar_libretro.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/azahar_libretro.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra32.citra2018",
+      "name": "Citra 2018 (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/citra2018_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/citra2018_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra32.citra_canary",
+      "name": "Citra Canary (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/citra_canary_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/citra_canary_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra32.citra",
+      "name": "Citra (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/citra_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/citra_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra32.panda3ds",
+      "name": "Panda3ds (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/panda3ds_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/panda3ds_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra32.azahar",
+      "name": "Azahar (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/azahar_libretro.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/azahar_libretro.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra64.citra2018",
+      "name": "Citra 2018 (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/citra2018_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra2018_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra64.citra_canary",
+      "name": "Citra Canary (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/citra_canary_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra_canary_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.com.panda3ds.pandroid",
+      "name": "Panda3DS",
+      "package": "com.panda3ds.pandroid",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.panda3ds.pandroid/com.panda3ds.pandroid.app.GameActivity\n  -e path {file.path}\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra64.citra",
+      "name": "Citra (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/citra_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/citra_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra64.panda3ds",
+      "name": "Panda3ds (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/panda3ds_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/panda3ds_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.ra64.azahar",
+      "name": "Azahar (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/azahar_libretro.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".3dsx",
+        ".app",
+        ".axf",
+        ".cci",
+        ".cxi",
+        ".elf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/azahar_libretro.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+    }
+  ]
+}

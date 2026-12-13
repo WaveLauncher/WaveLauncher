@@ -1,0 +1,211 @@
+{
+  "platform": {
+    "id": "pico8",
+    "shortname": "PICO8",
+    "name": "PICO-8",
+    "folderNames": [
+      "pico-8",
+      "pico-8 fantasy console",
+      "pico8",
+      "pico"
+    ],
+    "extensions": [
+      ".p8",
+      ".png"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+  },
+  "androidEmulators": [
+    {
+      "id": "pico8.io.wip.pico8",
+      "name": "Pico8 Wrapper (NaviVani's Fork)",
+      "package": "io.wip.pico8",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.wip.pico8/com.godot.game.GodotApp\n -a android.intent.action.VIEW\n -e GAME {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:png)$"
+    },
+    {
+      "id": "pico8.me.dt2dev.infinity",
+      "name": "Infinity P8 Player",
+      "package": "me.dt2dev.infinity",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n me.dt2dev.infinity/me.dt2dev.infinity.SchemeActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.com.sa_moo_rai.picpic",
+      "name": "PicPic",
+      "package": "com.sa_moo_rai.picpic",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.sa_moo_rai.picpic/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.be.codedreams.pixl8",
+      "name": "Pixl8",
+      "package": "be.codedreams.pixl8",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n be.codedreams.pixl8/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra.fake08",
+      "name": "FAKE-08",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/fake08_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/fake08_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra.retro8",
+      "name": "Retro8",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/retro8_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/retro8_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra32.fake08",
+      "name": "FAKE-08 (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/fake08_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/fake08_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra32.retro8",
+      "name": "Retro8 (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/retro8_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/retro8_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra64.fake08",
+      "name": "FAKE-08 (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/fake08_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/fake08_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    },
+    {
+      "id": "pico8.ra64.retro8",
+      "name": "Retro8 (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/retro8_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".p8",
+        ".png"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/retro8_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:p8|png)$"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "platform": {
+    "id": "quake",
+    "shortname": "QUAKE",
+    "name": "Quake Game Engine",
+    "folderNames": [
+      "quake",
+      "quake game engine"
+    ],
+    "extensions": [
+      ".bat",
+      ".idtech",
+      ".lnk",
+      ".pak",
+      ".pk3"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+  },
+  "androidEmulators": [
+    {
+      "id": "quake.ra.tyrquake",
+      "name": "TyrQuake",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/tyrquake_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".pak"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/tyrquake_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:pak)$"
+    },
+    {
+      "id": "quake.ra64.tyrquake",
+      "name": "TyrQuake (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/tyrquake_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".pak"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/tyrquake_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:pak)$"
+    },
+    {
+      "id": "quake.ra32.tyrquake",
+      "name": "TyrQuake (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/tyrquake_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".pak"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/tyrquake_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:pak)$"
+    }
+  ]
+}

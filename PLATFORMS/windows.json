@@ -1,0 +1,725 @@
+{
+  "platform": {
+    "id": "windows",
+    "shortname": "WINDOWS",
+    "name": "Microsoft Windows",
+    "folderNames": [
+      "amazon",
+      "amazon games",
+      "artemis",
+      "epic",
+      "epic games store",
+      "gog",
+      "gog galaxy",
+      "ibm pc",
+      "microsoft windows",
+      "moonlight",
+      "pc",
+      "steam",
+      "valve steam",
+      "windows",
+      "xbox game pass",
+      "xcloud",
+      "microsoft - windows"
+    ],
+    "extensions": [
+      ".amazon",
+      ".app",
+      ".art",
+      ".customgame",
+      ".desktop",
+      ".epic",
+      ".epicgame",
+      ".gog",
+      ".lnk",
+      ".localgameid",
+      ".moonlight",
+      ".pcgame",
+      ".steam",
+      ".steamappid",
+      ".url",
+      ".xcloud"
+    ],
+    "screenScraperId": 138,
+    "retroAchievementIds": [
+      72
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "windows.winlator.cmod",
+      "name": "Winlator [CMOD]",
+      "package": "com.winlator.cmod",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winlator.cmod/.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winlator.cmodproot",
+      "name": "Winlator [CMOD Proot]",
+      "package": "com.cmodded.winlator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.cmodded.winlator/com.winlator.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winlator.cmod.old",
+      "name": "Winlator [CMOD Legacy]",
+      "package": "com.winlator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winlator/.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.micewine.emu",
+      "name": "MiceWine",
+      "package": "com.micewine.emu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".lnk"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.micewine.emu/com.micewine.emu.activities.MainActivity\n -e exePath {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:lnk)$"
+    },
+    {
+      "id": "windows.gamehub.lite.local",
+      "name": "GameHub Lite [Local]",
+      "package": "emuready.gamehub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n emuready.gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.gamehub.lite.local.antutu",
+      "name": "GameHub Lite [Local - Antutu]",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.antutu.ABenchMark/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.gamehub.lite.local.pubg",
+      "name": "GameHub Lite [Local - PUBG]",
+      "package": "com.tencent.ig",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.tencent.ig/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.gamehub.lite.local.ludashi",
+      "name": "GameHub Lite [Local - Ludashi]",
+      "package": "com.ludashi.aibench",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.ludashi.aibench/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.gamehub.lite.steam",
+      "name": "GameHub Lite [Steam]",
+      "package": "emuready.gamehub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n emuready.gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.gamehub.lite.steam.antutu",
+      "name": "GameHub Lite [Steam - Antutu]",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.antutu.ABenchMark/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.gamehub.lite.steam.pubg",
+      "name": "GameHub Lite [Steam - PUBG]",
+      "package": "com.tencent.ig",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.tencent.ig/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.gamehub.lite.steam.ludashi",
+      "name": "GameHub Lite [Steam - Ludashi]",
+      "package": "com.ludashi.aibench",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a emuready.gamehub.lite.LAUNCH_GAME\n -n com.ludashi.aibench/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.app.gamenative.steam",
+      "name": "GameNative [Steam]",
+      "package": "app.gamenative",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a app.gamenative.LAUNCH_GAME\n -n app.gamenative/.MainActivity\n --ei app_id {tags.steamappid}\n --es game_source STEAM",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.app.gamenative.custom",
+      "name": "GameNative [Custom Game]",
+      "package": "app.gamenative",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".customgame",
+        ".pcgame"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a app.gamenative.LAUNCH_GAME\n -n app.gamenative/.MainActivity\n --ei app_id {tags.app_id}\n --es game_source CUSTOM_GAME",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:customgame|pcgame)$"
+    },
+    {
+      "id": "windows.app.gamenative.gog",
+      "name": "GameNative [GOG]",
+      "package": "app.gamenative",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".gog"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a app.gamenative.LAUNCH_GAME\n -n app.gamenative/.MainActivity\n --ei app_id {tags.gog}\n --es game_source GOG",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:gog)$"
+    },
+    {
+      "id": "windows.app.gamenative.epic",
+      "name": "GameNative [Epic Games]",
+      "package": "app.gamenative",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".epicgame",
+        ".epic"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a app.gamenative.LAUNCH_GAME\n -n app.gamenative/.MainActivity\n --ei app_id {tags.epicgame}\n --es game_source EPIC",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:epicgame|epic)$"
+    },
+    {
+      "id": "windows.app.gamenative.amazon",
+      "name": "GameNative [Amazon]",
+      "package": "app.gamenative",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".amazon"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a app.gamenative.LAUNCH_GAME\n -n app.gamenative/.MainActivity\n --ei app_id {tags.amazon}\n --es game_source AMAZON",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:amazon)$"
+    },
+    {
+      "id": "windows.droiddeck.launcher",
+      "name": "DroidDeck",
+      "package": "com.droiddeck.launcher",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a android.intent.action.VIEW\n -d {file.uri}\n -n com.droiddeck.launcher/com.droiddeck.launcher.MainActivity",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steam)$"
+    },
+    {
+      "id": "windows.droiddeck.launcher.pubg",
+      "name": "DroidDeck [PUBG]",
+      "package": "com.tencent.ig",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a android.intent.action.VIEW\n -d {file.uri}\n -n com.tencent.ig/com.droiddeck.launcher.FrontEndActivity",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steam)$"
+    },
+    {
+      "id": "windows.droiddeck.launcher.antutu",
+      "name": "DroidDeck [Antutu]",
+      "package": "com.antutu.benchmark.full",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a android.intent.action.VIEW\n -d {file.uri}\n -n com.antutu.benchmark.full/com.droiddeck.launcher.FrontEndActivity",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steam)$"
+    },
+    {
+      "id": "windows.droiddeck.launcher.ludashi",
+      "name": "DroidDeck [Ludashi]",
+      "package": "com.ludashi.benchmark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a android.intent.action.VIEW\n -d {file.uri}\n -n com.ludashi.benchmark/com.droiddeck.launcher.FrontEndActivity",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steam)$"
+    },
+    {
+      "id": "windows.moonlight.limelight",
+      "name": "Moonlight",
+      "package": "com.limelight",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".moonlight"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-n com.limelight/com.limelight.ShortcutTrampoline\n --es UUID {tags.moonlight_uuid}\n --es AppId {tags.moonlight_id}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:moonlight)$"
+    },
+    {
+      "id": "windows.artemis.noir",
+      "name": "Artemis",
+      "package": "com.limelight.noir",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".art"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-n com.limelight.noir/com.limelight.ShortcutTrampoline\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:art)$"
+    },
+    {
+      "id": "windows.xbplay.xbgamestream",
+      "name": "XBPlay",
+      "package": "com.studio08.xbgamestream",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xcloud"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a xcloudstart\n -n com.studio08.xbgamestream/com.studio08.xbgamestream.PWAMainMenuActivity\n --es titleId {tags.titleId}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xcloud)$"
+    },
+    {
+      "id": "windows.gamehub.lite.local.new",
+      "name": "GameHub Lite [Local]",
+      "package": "gamehub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a gamehub.lite.LAUNCH_GAME\n -n gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.gamehub.lite.steam.new",
+      "name": "GameHub Lite [Steam]",
+      "package": "gamehub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a gamehub.lite.LAUNCH_GAME\n -n gamehub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.winlator.ludashi",
+      "name": "Winlator [Ludashi]",
+      "package": "com.winlator.ludashi",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winlator.ludashi/com.winlator.cmod.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winlator.vanilla",
+      "name": "Winlator [Vanilla]",
+      "package": "com.winlator.vanilla",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winlator.vanilla/com.winlator.cmod.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winlator.ludashi.benchmark",
+      "name": "Winlator [Ludashi Benchmark]",
+      "package": "com.ludashi.benchmark",
+      "packageCandidates": [
+        "com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.ludashi.benchmark/com.winlator.cmod.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winlator.genshin",
+      "name": "Winlator [Genshin]",
+      "package": "com.miHoYo.GenshinImpact",
+      "packageCandidates": [
+        "com.miHoYo.GenshinImpact/com.winlator.cmod.XServerDisplayActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.miHoYo.GenshinImpact/com.winlator.cmod.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.banner.hub.steam",
+      "name": "BannerHub [Steam]",
+      "package": "banner.hub",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a banner.hub.LAUNCH_GAME\n -n banner.hub/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.banner.hub.lite.steam",
+      "name": "BannerHub Lite [Steam]",
+      "package": "banner.hub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".steamappid",
+        ".steam"
+      ],
+      "requiresInternet": true,
+      "launchArguments": "-a banner.hub.lite.LAUNCH_GAME\n -n banner.hub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es steamAppId {tags.steamappid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:steamappid|steam)$"
+    },
+    {
+      "id": "windows.banner.hub.local",
+      "name": "BannerHub [Local]",
+      "package": "banner.hub",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a banner.hub.LAUNCH_GAME\n -n banner.hub/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.banner.hub.lite.local",
+      "name": "BannerHub Lite [Local]",
+      "package": "banner.hub.lite",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".localgameid"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-a banner.hub.lite.LAUNCH_GAME\n -n banner.hub.lite/com.xj.landscape.launcher.ui.gamedetail.GameDetailActivity\n --es localGameId {tags.localgameid}\n --ez autoStartGame true",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:localgameid)$"
+    },
+    {
+      "id": "windows.winnative.vanilla",
+      "name": "WinNative [Vanilla]",
+      "package": "com.winnative.cmod",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winnative.cmod/com.winlator.cmod.runtime.display.XServerDisplayActivity\n -e shortcut_path {file.path}\n --activity-clear-task\n --activity-clear-top\n --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winnative.ludashi",
+      "name": "WinNative [Ludashi]",
+      "package": "com.ludashi.benchmark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.ludashi.benchmark/com.winlator.cmod.runtime.display.XServerDisplayActivity\n -e shortcut_path {file.path}\n --activity-clear-task\n --activity-clear-top\n --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winnative.antutu",
+      "name": "WinNative [Antutu]",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/com.winlator.cmod.runtime.display.XServerDisplayActivity\n -e shortcut_path {file.path}\n --activity-clear-task\n --activity-clear-top\n --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    },
+    {
+      "id": "windows.winnative.pubg",
+      "name": "WinNative [PUBG]",
+      "package": "com.tencent.ig",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".desktop"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.tencent.ig/com.winlator.cmod.runtime.display.XServerDisplayActivity\n -e shortcut_path {file.path}\n --activity-clear-task\n --activity-clear-top\n --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:desktop)$"
+    }
+  ],
+  "folder": {
+    "id": "windows_folder",
+    "platformId": "windows",
+    "displayName": "Windows",
+    "iconPath": "platforms/image/windows",
+    "description": "auto",
+    "scrapeAction": true,
+    "rootMatch": "all",
+    "source": "host-apps"
+  }
+}

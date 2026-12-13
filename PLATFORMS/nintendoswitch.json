@@ -1,0 +1,888 @@
+{
+  "platform": {
+    "id": "nintendoswitch",
+    "shortname": "SWITCH",
+    "name": "Nintendo Switch",
+    "folderNames": [
+      "nintendo switch",
+      "switch",
+      "nintendo - nintendo switch",
+      "nintendoswitch"
+    ],
+    "extensions": [
+      ".lnk",
+      ".nca",
+      ".nro",
+      ".nso",
+      ".nsp",
+      ".xci",
+      ".nsz",
+      ".xcz",
+      ".nup"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 225,
+    "retroAchievementIds": [
+      111
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "switch.skyline.emu",
+      "name": "Skyline",
+      "package": "skyline.emu",
+      "packageCandidates": [
+        "org.yuzu.yuzu_emu"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n skyline.emu/emu.skyline.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.stratoemu.strato",
+      "name": "Strato (Official)",
+      "package": "org.stratoemu.strato",
+      "packageCandidates": [
+        "org.yuzu.yuzu_emu.ea"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.stratoemu.strato/org.stratoemu.strato.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.eden.eden_emulator",
+      "name": "Eden",
+      "package": "dev.eden.eden_emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eden.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.eglantine.eglantine",
+      "name": "Eglantine",
+      "package": "dev.eglantine.eglantine",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xci",
+        ".nsp",
+        ".nca",
+        ".nro",
+        ".nsz",
+        ".xcz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eglantine.eglantine/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xci|nsp|nca|nro|nsz|xcz)$"
+    },
+    {
+      "id": "switch.com.antutu.ABenchMark.eglantine",
+      "name": "Eglantine (AnTuTu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".xci",
+        ".nsp",
+        ".nca",
+        ".nro",
+        ".nsz",
+        ".xcz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:xci|nsp|nca|nro|nsz|xcz)$"
+    },
+    {
+      "id": "switch.dev.legacy.eden_emulator",
+      "name": "Eden (Legacy)",
+      "package": "dev.legacy.eden_emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.legacy.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.eden.eden_emulator_legacy",
+      "name": "Eden (Optimized)",
+      "package": "com.miHoYo.Yuanshen",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.miHoYo.Yuanshen/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.eden.eden_emulator.nightly",
+      "name": "Eden Nightly",
+      "package": "dev.eden.eden_emulator.nightly",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eden.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.legacy.eden_emulator.nightly",
+      "name": "Eden Nightly (Legacy)",
+      "package": "dev.legacy.eden_emulator.nightly",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.legacy.eden_emulator.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.mihoyo.yuanshen.nightly",
+      "name": "Eden Nightly (Optimized)",
+      "package": "com.miHoYo.Yuanshen.nightly",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.miHoYo.Yuanshen.nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.yuzu.yuzu_emu",
+      "name": "Yuzu",
+      "package": "org.yuzu.yuzu_emu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.yuzu.yuzu_emu/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.yuzu.yuzu_emu.ea",
+      "name": "Yuzu (Early Access)",
+      "package": "org.yuzu.yuzu_emu.ea",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.yuzu.yuzu_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.suyu.suyu_emu.relWithDebInfo",
+      "name": "Suyu",
+      "package": "dev.suyu.suyu_emu.relWithDebInfo",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.suyu.suyu_emu.relWithDebInfo/dev.suyu.suyu_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.suyu.suyu_emu",
+      "name": "Suyu (Mainline)",
+      "package": "org.suyu.suyu_emu",
+      "packageCandidates": [
+        "org.suyu.suyu_emu/org.suyu.suyu_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.suyu.suyu_emu/org.suyu.suyu_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.suyu.suyu_emu",
+      "name": "Suyu (Dev)",
+      "package": "dev.suyu.suyu_emu",
+      "packageCandidates": [
+        "dev.suyu.suyu_emu/dev.suyu.suyu_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.suyu.suyu_emu/dev.suyu.suyu_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.andromeda.androbench2",
+      "name": "Nyushu",
+      "package": "com.andromeda.androbench2",
+      "packageCandidates": [
+        "com.andromeda.androbench2/org.suyu.suyu_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.andromeda.androbench2/org.suyu.suyu_emu.activities.EmulationActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.sumi.SumiEmulator",
+      "name": "Sumi",
+      "package": "com.sumi.SumiEmulator",
+      "packageCandidates": [
+        "com.sumi.SumiEmulator/org.sumi.sumi_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.sumi.SumiEmulator/org.sumi.sumi_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.antutu.ABenchMark.sumi",
+      "name": "Sumi (Antutu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [
+        "com.antutu.ABenchMark/org.sumi.sumi_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.sumi.sumi_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.uzuy.uzuy_emu",
+      "name": "Uzuy",
+      "package": "org.uzuy.uzuy_emu",
+      "packageCandidates": [
+        "org.uzuy.uzuy_emu/.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.uzuy.uzuy_emu/.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.uzuy.uzuy_emu.ea",
+      "name": "Uzuy (Early Access)",
+      "package": "org.uzuy.uzuy_emu.ea",
+      "packageCandidates": [
+        "org.uzuy.uzuy_emu.ea/org.uzuy.uzuy_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.uzuy.uzuy_emu.ea/org.uzuy.uzuy_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.uzuy.uzuy_emu.mmjr",
+      "name": "Uzuy (MMJR)",
+      "package": "org.uzuy.uzuy_emu.mmjr",
+      "packageCandidates": [
+        "org.uzuy.uzuy_emu.mmjr/org.uzuy.uzuy_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.uzuy.uzuy_emu.mmjr/org.uzuy.uzuy_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.antutu.ABenchMark.ea.uzuy",
+      "name": "Uzuy (Antutu EA)",
+      "package": "com.antutu.ABenchMark.ea",
+      "packageCandidates": [
+        "com.antutu.ABenchMark.ea/org.uzuy.uzuy_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark.ea/org.uzuy.uzuy_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.antutu.ABenchMark.uzuy",
+      "name": "Uzuy (Antutu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [
+        "com.antutu.ABenchMark/org.uzuy.uzuy_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.uzuy.uzuy_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.Ziunx.Ziunx_emu.ea",
+      "name": "Ziunx",
+      "package": "org.Ziunx.Ziunx_emu.ea",
+      "packageCandidates": [
+        "org.Ziunx.Ziunx_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.Ziunx.Ziunx_emu.ea/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.sudachi.sudachi_emu",
+      "name": "Sudachi (Mainline)",
+      "package": "org.sudachi.sudachi_emu",
+      "packageCandidates": [
+        "org.sudachi.sudachi_emu/org.sudachi.sudachi_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.sudachi.sudachi_emu/org.sudachi.sudachi_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.sudachi.sudachi_emu.ea",
+      "name": "Sudachi (Early Access)",
+      "package": "org.sudachi.sudachi_emu.ea",
+      "packageCandidates": [
+        "org.sudachi.sudachi_emu.ea/org.sudachi.sudachi_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.sudachi.sudachi_emu.ea/org.sudachi.sudachi_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.citron.citron_emu",
+      "name": "Citron",
+      "package": "org.citron.citron_emu",
+      "packageCandidates": [
+        "org.citron.citron_emu/.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.citron.citron_emu/org.citron.citron_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.citron.citron_emu.ea",
+      "name": "Citron (Early Access)",
+      "package": "org.citron.citron_emu.ea",
+      "packageCandidates": [
+        "org.citron.citron_emu.ea/org.citron.citron_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.citron.citron_emu.ea/org.citron.citron_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.antutu.ABenchMark.citron",
+      "name": "Citron (Antutu)",
+      "package": "com.antutu.ABenchMark",
+      "packageCandidates": [
+        "com.antutu.ABenchMark/org.citron.citron_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.antutu.ABenchMark/org.citron.citron_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.com.miHoYo.Yuanshen.citron",
+      "name": "Citron (Genshin)",
+      "package": "com.miHoYo.Yuanshen",
+      "packageCandidates": [
+        "com.miHoYo.Yuanshen/org.citron.citron_emu.activities.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.miHoYo.Yuanshen/org.citron.citron_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.kenjinx.android",
+      "name": "Kenji-NX",
+      "package": "org.kenjinx.android",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.kenjinx.android/.MainActivity\n -a org.kenjinx.android.LAUNCH_GAME\n -e bootPath {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.org.benjisc.android",
+      "name": "Benji-SC",
+      "package": "org.benjisc.android",
+      "packageCandidates": [
+        "org.benjisc.android/org.kenjinx.android.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.benjisc.android/org.kenjinx.android.MainActivity\n -a org.kenjinx.android.LAUNCH_GAME\n -e bootPath {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.eden.eden_nightly",
+      "name": "Eden (Nightly)",
+      "package": "dev.eden.eden_nightly",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.eden.eden_nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.switch.com.miHoYo.Yuanshen.eden",
+      "name": "Eden (Optimized)",
+      "package": "switch.com.miHoYo.Yuanshen.eden",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n switch.com.miHoYo.Yuanshen.eden/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.switch.dev.eden.eden_nightly",
+      "name": "Eden (Nightly)",
+      "package": "switch.dev.eden.eden_nightly",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n switch.dev.eden.eden_nightly/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.switch.dev.legacy.eden_emulator",
+      "name": "Eden (Legacy)",
+      "package": "switch.dev.legacy.eden_emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n switch.dev.legacy.eden_emulator/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.igawa6.edenduo",
+      "name": "Eden Duo",
+      "package": "dev.igawa6.edenduo",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.igawa6.edenduo/org.yuzu.yuzu_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.lemon.lemon_emulator",
+      "name": "Lemon",
+      "package": "dev.lemon.lemon_emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nro",
+        ".nso",
+        ".nca",
+        ".xci",
+        ".nsp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.lemon.lemon_emulator/dev.lemon.lemon_emu.activities.EmulationActivity\n  -a android.nfc.action.TECH_DISCOVERED\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nro|nso|nca|xci|nsp)$"
+    },
+    {
+      "id": "switch.dev.nxnative.android.peanuts",
+      "name": "Peanuts Native",
+      "package": "dev.nxnative.android.peanuts",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".nup"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n dev.nxnative.android.peanuts/dev.peanuts.launch.LaunchActivity\n  -e game {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nup)$"
+    }
+  ]
+}

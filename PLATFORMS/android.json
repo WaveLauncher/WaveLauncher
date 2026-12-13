@@ -1,0 +1,46 @@
+{
+  "platform": {
+    "id": "android",
+    "shortname": "ANDROID",
+    "name": "Android",
+    "folderNames": [
+      "android"
+    ],
+    "extensions": []
+  },
+  "folder": {
+    "id": "android_folder",
+    "platformId": "android",
+    "displayName": "Android",
+    "iconPath": "asset.platforms.image.android",
+    "description": "auto",
+    "scrapeAction": true,
+    "rootMatch": "game",
+    "subfolders": [
+      {
+        "id": "android_folder_favorites",
+        "displayName": "Favorites",
+        "match": "favorite"
+      },
+      {
+        "id": "android_games",
+        "displayName": "Android Games",
+        "assetKey": "asset.launcher-icons.games",
+        "iconPath": "asset.launcher-icons.games",
+        "match": "game"
+      },
+      {
+        "id": "android_emulators",
+        "displayName": "Emulators",
+        "assetKey": "asset.icon.emulators",
+        "match": "emulator"
+      },
+      {
+        "id": "android_apps",
+        "displayName": "Android Apps",
+        "assetKey": "asset.icon.apps",
+        "match": "app"
+      }
+    ]
+  }
+}

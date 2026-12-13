@@ -1,0 +1,96 @@
+{
+  "platform": {
+    "id": "doom",
+    "shortname": "DOOM",
+    "name": "Doom Game Engine",
+    "folderNames": [
+      "doom",
+      "doom game engine",
+      "doom ports"
+    ],
+    "extensions": [
+      ".bat",
+      ".idtech",
+      ".ipk3",
+      ".iwad",
+      ".lnk",
+      ".pk3",
+      ".pk4",
+      ".pwad",
+      ".wad",
+      ".zip"
+    ],
+    "screenScraperId": 135,
+    "retroAchievementIds": [
+      74
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "doom.ra.prboom",
+      "name": "Prboom",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/prboom_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".iwad",
+        ".pwad",
+        ".wad",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/prboom_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iwad|pwad|wad|zip)$"
+    },
+    {
+      "id": "doom.ra64.prboom",
+      "name": "Prboom (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/prboom_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".iwad",
+        ".pwad",
+        ".wad",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/prboom_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iwad|pwad|wad|zip)$"
+    },
+    {
+      "id": "doom.ra32.prboom",
+      "name": "Prboom (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/prboom_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".iwad",
+        ".pwad",
+        ".wad",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/prboom_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iwad|pwad|wad|zip)$"
+    }
+  ]
+}

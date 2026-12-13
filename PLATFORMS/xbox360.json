@@ -1,0 +1,195 @@
+{
+  "platform": {
+    "id": "xbox360",
+    "shortname": "XBOX360",
+    "name": "Xbox 360",
+    "folderNames": [
+      "microsoft xbox 360",
+      "xbox360",
+      "microsoft - xbox 360"
+    ],
+    "extensions": [
+      ".iso",
+      ".lnk",
+      ".xex",
+      ".zar"
+    ],
+    "screenScraperId": 33,
+    "retroAchievementIds": [
+      23
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "xbox360.winlator.cmod",
+      "name": "Winlator CMod",
+      "package": "com.winlator.cmod",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".lnk"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.winlator.cmod/.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:lnk)$"
+    },
+    {
+      "id": "xbox360.winlator.cmodproot",
+      "name": "Winlator CMod Proot",
+      "package": "com.cmodded.winlator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".lnk"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.cmodded.winlator/com.winlator.XServerDisplayActivity\n  -e shortcut_path {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:lnk)$"
+    },
+    {
+      "id": "xbox360.micewine.emu",
+      "name": "MiceWine",
+      "package": "com.micewine.emu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".lnk"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.micewine.emu/com.micewine.emu.activities.MainActivity\n -e exePath {file.path}\n  --activity-clear-task\n  --activity-clear-top\n  --activity-no-history",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:lnk)$"
+    },
+    {
+      "id": "xbox360.aenu.ax360e",
+      "name": "aX360e",
+      "package": "aenu.ax360e",
+      "packageCandidates": [
+        "aenu.ax360e/aenu.ax360e.EmulatorActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n aenu.ax360e/aenu.ax360e.EmulatorActivity\n -a aenu.intent.action.AX360E\n -e game_uri {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex)$"
+    },
+    {
+      "id": "xbox360.aenu.ax360e.free",
+      "name": "aX360e (Free)",
+      "package": "aenu.ax360e.free",
+      "packageCandidates": [
+        "aenu.ax360e.free/aenu.ax360e.EmulatorActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n aenu.ax360e.free/aenu.ax360e.EmulatorActivity\n -a aenu.intent.action.AX360E\n -e game_uri {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex)$"
+    },
+    {
+      "id": "xbox360.emu.x360.mobile",
+      "name": "X360 Mobile",
+      "package": "emu.x360.mobile",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex",
+        ".zar"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n emu.x360.mobile/emu.x360.mobile.X360MobileGameLaunchActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex|zar)$"
+    },
+    {
+      "id": "xbox360.xendroid.compose",
+      "name": "XenDroid",
+      "package": "xendroid.compose",
+      "packageCandidates": [
+        "xendroid.compose/.EmulatorHostActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n xendroid.compose/.EmulatorHostActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex|zar)$"
+    },
+    {
+      "id": "xbox360.xendroid.compose.fork",
+      "name": "XenDroid",
+      "package": "xendroid.compose.fork",
+      "packageCandidates": [
+        "xendroid.compose.fork/.EmulatorHostActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n xendroid.compose.fork/.EmulatorHostActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex|zar)$"
+    },
+    {
+      "id": "xbox360.xendroid.plus",
+      "name": "Xendroid+",
+      "package": "xendroid.compose.fork",
+      "packageCandidates": [
+        "xendroid.compose.fork/xendroid.compose.EmulatorHostActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xex",
+        ".zar"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n xendroid.compose.fork/xendroid.compose.EmulatorHostActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xex|zar)$"
+    }
+  ]
+}

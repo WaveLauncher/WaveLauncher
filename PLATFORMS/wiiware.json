@@ -1,0 +1,228 @@
+{
+  "platform": {
+    "id": "wiiware",
+    "shortname": "WiiWARE",
+    "name": "Nintendo WiiWare",
+    "folderNames": [
+      "wiiware",
+      "nintendo wiiware",
+      "nintendo - wiiware"
+    ],
+    "extensions": [
+      ".wad"
+    ],
+    "acceptedFilenameRegex": "",
+    "screenScraperId": 16,
+    "retroAchievementIds": [
+      19
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "wiiware.org.dolphinemu.dolphinemu",
+      "name": "Dolphin Emulator",
+      "package": "org.dolphinemu.dolphinemu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".rvz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.dolphinemu/.ui.main.MainActivity\n  -a android.intent.action.MAIN\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz|m3u)$"
+    },
+    {
+      "id": "wiiware.org.dolphinemu.handheld",
+      "name": "Dolphin [Handheld]",
+      "package": "org.dolphinemu.handheld",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.handheld/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.mm.jr",
+      "name": "Dolphin [org.mm.jr]",
+      "package": "org.mm.jr",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.mm.jr/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.mm.j",
+      "name": "Dolphin [org.mm.j]",
+      "package": "org.mm.j",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.mm.j/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.dolphinemu.mmjr",
+      "name": "Dolphin [MMJR]",
+      "package": "org.dolphinemu.mmjr",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.dolphinemu.mmjr3",
+      "name": "Dolphin [MMJR3]",
+      "package": "org.dolphinemu.mmjr3",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.mmjr3/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.dolphin.ishiirukadark",
+      "name": "Dolphin Ishiiruka",
+      "package": "org.dolphin.ishiirukadark",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphin.ishiirukadark/org.dolphinemu.dolphinemu.ui.main.MainActivity\n  -a android.intent.action.VIEW\n  -e AutoStartFile {file.path}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz)$"
+    },
+    {
+      "id": "wiiware.org.dolphinemu.dolphinemu.debug",
+      "name": "Dolphin (Debug Build)",
+      "package": "org.dolphinemu.dolphinemu.debug",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".rvz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.dolphinemu.dolphinemu.debug/org.dolphinemu.dolphinemu.ui.main.MainActivity\n -a android.intent.action.MAIN\n -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|tgc|wad|wbfs|rvz|m3u)$"
+    },
+    {
+      "id": "wiiware.ra.dolphin",
+      "name": "Dolphin",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/dolphin_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".m3u",
+        ".rvz",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".wia"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/dolphin_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n --activity-new-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|m3u|rvz|tgc|wad|wbfs|wia)$"
+    },
+    {
+      "id": "wiiware.ra64.dolphin",
+      "name": "Dolphin (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/dolphin_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".ciso",
+        ".dff",
+        ".dol",
+        ".elf",
+        ".gcm",
+        ".gcz",
+        ".iso",
+        ".m3u",
+        ".rvz",
+        ".tgc",
+        ".wad",
+        ".wbfs",
+        ".wia"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/dolphin_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n --activity-new-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ciso|dff|dol|elf|gcm|gcz|iso|m3u|rvz|tgc|wad|wbfs|wia)$"
+    }
+  ]
+}

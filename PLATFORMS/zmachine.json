@@ -1,0 +1,111 @@
+{
+  "platform": {
+    "id": "zmachine",
+    "shortname": "ZMACHINE",
+    "name": "Infocom Z-Machine",
+    "folderNames": [
+      "infocom z-machine",
+      "zmachine",
+      "infocom - z-machine"
+    ],
+    "extensions": [
+      ".dat",
+      ".z1",
+      ".z2",
+      ".z3",
+      ".z4",
+      ".z5",
+      ".z6",
+      ".z7",
+      ".z8",
+      ".zblorb",
+      ".zlb"
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "zmachine.ra.mojozork",
+      "name": "MojoZork",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mojozork_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".z1",
+        ".z2",
+        ".z3",
+        ".z4",
+        ".z5",
+        ".z6",
+        ".z7",
+        ".z8",
+        ".zblorb",
+        ".dat"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mojozork_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:z1|z2|z3|z4|z5|z6|z7|z8|zblorb|dat)$"
+    },
+    {
+      "id": "zmachine.ra64.mojozork",
+      "name": "MojoZork (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mojozork_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".z1",
+        ".z2",
+        ".z3",
+        ".z4",
+        ".z5",
+        ".z6",
+        ".z7",
+        ".z8",
+        ".zblorb",
+        ".dat"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mojozork_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:z1|z2|z3|z4|z5|z6|z7|z8|zblorb|dat)$"
+    },
+    {
+      "id": "zmachine.ra32.mojozork",
+      "name": "MojoZork (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mojozork_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".z1",
+        ".z2",
+        ".z3",
+        ".z4",
+        ".z5",
+        ".z6",
+        ".z7",
+        ".z8",
+        ".zblorb",
+        ".dat"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mojozork_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:z1|z2|z3|z4|z5|z6|z7|z8|zblorb|dat)$"
+    }
+  ]
+}

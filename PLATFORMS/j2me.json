@@ -1,0 +1,128 @@
+{
+  "platform": {
+    "id": "j2me",
+    "shortname": "J2ME",
+    "name": "Java 2 ME",
+    "folderNames": [
+      "j2me",
+      "java 2 micro edition (j2me)",
+      "java me",
+      "java 2 micro edition",
+      "java2microedition",
+      "java 2 micro",
+      "java2micro",
+      "mobile - j2me"
+    ],
+    "extensions": [
+      ".7z",
+      ".jad",
+      ".jam",
+      ".jar",
+      ".java",
+      ".kjx",
+      ".sqc",
+      ".zip"
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "j2me.ru.playsoftware.j2meloader",
+      "name": "ru.playsoftware.j2meloader",
+      "package": "ru.playsoftware.j2meloader",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n ru.playsoftware.j2meloader/ru.playsoftware.j2meloader.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:java|jar)$"
+    },
+    {
+      "id": "j2me.ru.woesss.j2meloader",
+      "name": "jl-mod",
+      "package": "ru.woesss.j2meloader",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [],
+      "requiresInternet": false,
+      "launchArguments": "-n ru.woesss.j2meloader/ru.playsoftware.j2meloader.MainActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:java|jar)$"
+    },
+    {
+      "id": "j2me.ra.squirreljme",
+      "name": "Squirreljme",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/squirreljme_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".jad",
+        ".jam",
+        ".jar",
+        ".kjx",
+        ".sqc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/squirreljme_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:jad|jam|jar|kjx|sqc)$"
+    },
+    {
+      "id": "j2me.ra64.squirreljme",
+      "name": "Squirreljme (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/squirreljme_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".jad",
+        ".jam",
+        ".jar",
+        ".kjx",
+        ".sqc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/squirreljme_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:jad|jam|jar|kjx|sqc)$"
+    },
+    {
+      "id": "j2me.ra32.squirreljme",
+      "name": "Squirreljme (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/squirreljme_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".jad",
+        ".jam",
+        ".jar",
+        ".kjx",
+        ".sqc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/squirreljme_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:jad|jam|jar|kjx|sqc)$"
+    }
+  ]
+}

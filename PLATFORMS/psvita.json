@@ -1,0 +1,98 @@
+{
+  "platform": {
+    "id": "psvita",
+    "shortname": "PSVITA",
+    "name": "PlayStation Vita",
+    "folderNames": [
+      "psvita",
+      "sony playstation vita",
+      "sony ps vita",
+      "sony - playstation vita",
+      "psv"
+    ],
+    "extensions": [
+      ".dpt",
+      ".psvita"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 62,
+    "retroAchievementIds": [35]
+  },
+"androidEmulators": [
+    {
+      "id": "psv.vita3k",
+      "name": "Vita3k",
+      "package": "org.vita3k.emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt",
+        ".psvita"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.vita3k.emulator/org.vita3k.emulator.Emulator\n -a LAUNCH_{tags.vita_game_id}\n --esa \"AppStartParameters\" \"-r\",\"{tags.vita_game_id}\"",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt|psvita)$"
+    },
+    {
+      "id": "psv.vita3k.zx",
+      "name": "Vita3k ZX",
+      "package": "org.vita3k.emulator.ikhoeyZX",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt",
+        ".psvita"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.vita3k.emulator.ikhoeyZX/org.vita3k.emulator.Emulator\n -a LAUNCH_{tags.vita_game_id}\n --esa \"AppStartParameters\" \"-r\",\"{tags.vita_game_id}\"",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt|psvita)$"
+    },
+    {
+      "id": "psv.vita3k.plus",
+      "name": "Vita3K Plus",
+      "package": "org.vita3kplus.emulator",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt",
+        ".psvita"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.vita3kplus.emulator/org.vita3k.emulator.Emulator\n -a LAUNCH_{tags.vita_game_id}\n --esa \"AppStartParameters\" \"-r\",\"{tags.vita_game_id}\"",
+      "attachGameUri": false,
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt|psvita)$"
+    },
+    {
+      "id": "psv.com.sbro.emucorev",
+      "name": "EmuCoreV",
+      "package": "com.sbro.emucorev",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".dpt",
+        ".psvita"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.sbro.emucorev/.core.vita.Emulator\n -a com.sbro.emucorev.action.LAUNCH\n --es titleId {tags.vita_game_id}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:dpt|psvita)$"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+name: Publish platforms
+
+on:
+  push:
+    branches: [Main]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check PLATFORMS changes
+        id: changes
+        run: |
+          before="${{ github.event.before }}"
+          if git ls-remote --exit-code --heads origin platforms >/dev/null \
+            && git cat-file -e "$before^{commit}" 2>/dev/null \
+            && git diff --quiet "$before" "$GITHUB_SHA" -- PLATFORMS; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build platforms.zip and update.json
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          zip -r "$RUNNER_TEMP/platforms.zip" PLATFORMS
+          printf '{"updateAt":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$RUNNER_TEMP/update.json"
+
+      - name: Commit to platforms branch
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin platforms; then
+            git fetch origin platforms
+            git checkout -B platforms origin/platforms
+          else
+            git checkout --orphan platforms
+            git rm -rf --quiet .
+          fi
+          cp "$RUNNER_TEMP/platforms.zip" "$RUNNER_TEMP/update.json" .
+          git add platforms.zip update.json
+          git commit -m "Update platforms"
+          git push origin platforms

@@ -1,0 +1,48 @@
+{
+  "platform": {
+    "id": "playstation4",
+    "shortname": "PS4",
+    "name": "PlayStation 4",
+    "folderNames": [
+      "ps4",
+      "sony playstation 4",
+      "sony - playstation 4",
+      "playstation4"
+    ],
+    "extensions": [
+      ".bin",
+      ".elf",
+      ".iso",
+      ".pkg",
+      ".self"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 60,
+    "retroAchievementIds": []
+  },
+  "androidEmulators": [
+    {
+      "id": "ps4.com.bachatas4.android",
+      "name": "Bachata S4",
+      "package": "com.bachatas4.android",
+      "packageCandidates": [
+        "com.bachatas4.android/com.bachatas4.android.DirectLaunchActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".elf",
+        ".iso",
+        ".pkg",
+        ".self"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.bachatas4.android/com.bachatas4.android.DirectLaunchActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|elf|iso|pkg|self)$"
+    }
+  ]
+}

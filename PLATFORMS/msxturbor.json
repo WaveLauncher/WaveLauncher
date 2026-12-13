@@ -1,0 +1,232 @@
+{
+  "platform": {
+    "id": "msxturbor",
+    "shortname": "TURBOR",
+    "name": "MSX Turbo R",
+    "folderNames": [
+      "msx turbo r",
+      "msxturbor",
+      "microsoft - msx turbo r"
+    ],
+    "extensions": [
+      ".7z",
+      ".cas",
+      ".col",
+      ".di1",
+      ".di2",
+      ".dmk",
+      ".dsk",
+      ".fd1",
+      ".fd2",
+      ".m3u",
+      ".mx1",
+      ".mx2",
+      ".ogv",
+      ".ri",
+      ".rom",
+      ".sc",
+      ".sg",
+      ".wav",
+      ".xsa",
+      ".zip"
+    ],
+    "screenScraperId": 118,
+    "retroAchievementIds": [
+      29
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "msx.com.explusalpha.MsxEmu",
+      "name": "com.explusalpha.MsxEmu",
+      "package": "com.explusalpha.MsxEmu",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".fdi",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.explusalpha.MsxEmu/com.imagine.BaseActivity\n  -a android.intent.action.VIEW\n  -d {file.path}\n  -t application/zip",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|fdi|m3u|mx1|mx2|ri|rom|sc|sg)$"
+    },
+    {
+      "id": "msx.ra.fmsx",
+      "name": "fMSX",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/fmsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".dsk",
+        ".fdi",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".rom"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/fmsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|dsk|fdi|m3u|mx1|mx2|rom|zip|7z)$"
+    },
+    {
+      "id": "msx.ra.bluemsx",
+      "name": "blueMSX",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    },
+    {
+      "id": "msx.ra64.fmsx",
+      "name": "fMSX (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/fmsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".dsk",
+        ".fdi",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".rom"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/fmsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|dsk|fdi|m3u|mx1|mx2|rom|zip|7z)$"
+    },
+    {
+      "id": "msx.ra64.bluemsx",
+      "name": "blueMSX (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    },
+    {
+      "id": "msx.ra32.fmsx",
+      "name": "fMSX (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/fmsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".dsk",
+        ".fdi",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".rom"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/fmsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|dsk|fdi|m3u|mx1|mx2|rom|zip|7z)$"
+    },
+    {
+      "id": "msx.ra32.bluemsx",
+      "name": "blueMSX (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    }
+  ]
+}

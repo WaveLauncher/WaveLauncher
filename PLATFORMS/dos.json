@@ -1,0 +1,276 @@
+{
+  "platform": {
+    "id": "dos",
+    "shortname": "DOS",
+    "name": "DOS / MS-DOS",
+    "folderNames": [
+      "dos",
+      "dos (pc)",
+      "ibm pc",
+      "ms-dos",
+      "msdos",
+      "pc",
+      "ibm - pc"
+    ],
+    "extensions": [
+      ".7z",
+      ".bat",
+      ".com",
+      ".conf",
+      ".cue",
+      ".dosz",
+      ".exe",
+      ".ima",
+      ".img",
+      ".ins",
+      ".iso",
+      ".m3u",
+      ".m3u8",
+      ".vhd",
+      ".zip"
+    ],
+    "screenScraperId": 135,
+    "retroAchievementIds": [
+      71
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "dos.ra.dosbox_pure",
+      "name": "DOSBox Pure",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/dosbox_pure_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".cue",
+        ".dosz",
+        ".exe",
+        ".ima",
+        ".img",
+        ".ins",
+        ".iso",
+        ".m3u",
+        ".m3u8",
+        ".vhd",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/dosbox_pure_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|cue|dosz|exe|ima|img|ins|iso|m3u|m3u8|vhd|zip)$"
+    },
+    {
+      "id": "dos.ra.dosbox_svn",
+      "name": "DOSBox SVN",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/dosbox_svn_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/dosbox_svn_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    },
+    {
+      "id": "dos.ra.dosbox_core",
+      "name": "DOSBox Core",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/dosbox_core_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/dosbox_core_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    },
+    {
+      "id": "dos.ra64.dosbox_pure",
+      "name": "DOSBox Pure (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/dosbox_pure_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".cue",
+        ".dosz",
+        ".exe",
+        ".ima",
+        ".img",
+        ".ins",
+        ".iso",
+        ".m3u",
+        ".m3u8",
+        ".vhd",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_pure_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|cue|dosz|exe|ima|img|ins|iso|m3u|m3u8|vhd|zip)$"
+    },
+    {
+      "id": "dos.ra64.dosbox_svn",
+      "name": "DOSBox SVN (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/dosbox_svn_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_svn_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    },
+    {
+      "id": "dos.ra64.dosbox_core",
+      "name": "DOSBox Core (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/dosbox_core_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/dosbox_core_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    },
+    {
+      "id": "dos.ra32.dosbox_pure",
+      "name": "DOSBox Pure (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/dosbox_pure_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".cue",
+        ".dosz",
+        ".exe",
+        ".ima",
+        ".img",
+        ".ins",
+        ".iso",
+        ".m3u",
+        ".m3u8",
+        ".vhd",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_pure_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|cue|dosz|exe|ima|img|ins|iso|m3u|m3u8|vhd|zip)$"
+    },
+    {
+      "id": "dos.ra32.dosbox_svn",
+      "name": "DOSBox SVN (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/dosbox_svn_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_svn_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    },
+    {
+      "id": "dos.ra32.dosbox_core",
+      "name": "DOSBox Core (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/dosbox_core_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bat",
+        ".com",
+        ".conf",
+        ".cue",
+        ".exe",
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/dosbox_core_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bat|com|conf|cue|exe|iso)$"
+    }
+  ]
+}

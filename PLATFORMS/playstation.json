@@ -1,0 +1,634 @@
+{
+  "platform": {
+    "id": "playstation",
+    "shortname": "PS1",
+    "name": "PlayStation",
+    "folderNames": [
+      "ps1",
+      "psx",
+      "sony playstation",
+      "ps",
+      "sony - playstation",
+      "playstation"
+    ],
+    "extensions": [
+      ".7z",
+      ".bin",
+      ".cbn",
+      ".ccd",
+      ".chd",
+      ".cue",
+      ".ecm",
+      ".exe",
+      ".img",
+      ".iso",
+      ".m3u",
+      ".mdf",
+      ".mds",
+      ".minipsf",
+      ".pbp",
+      ".psexe",
+      ".psf",
+      ".toc",
+      ".z",
+      ".zip",
+      ".znx"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 57,
+    "retroAchievementIds": [
+      12
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "psx.com.github.stenzek.duckstation",
+      "name": "Duckstation",
+      "package": "com.github.stenzek.duckstation",
+      "packageCandidates": [
+        "com.github.stenzek.duckstation/.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.github.stenzek.duckstation/.EmulationActivity\n-e bootPath {file.uri} \n  --ez resumeState 0 \n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.com.nanodata.armsx",
+      "name": "ARMSX1",
+      "package": "com.nanodata.armsx",
+      "packageCandidates": [
+        "com.nanodata.armsx/com.armsx2.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".pbp"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.nanodata.armsx/com.armsx2.Main\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task\n --activity-clear-top\n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|img|iso|m3u|pbp)$"
+    },
+    {
+      "id": "psx.com.github.stenzek.duckstation.legacy",
+      "name": "Duckstation Legacy",
+      "package": "com.github.stenzek.duckstation",
+      "packageCandidates": [
+        "com.github.stenzek.duckstation/.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.github.stenzek.duckstation/.EmulationActivity\n-e bootPath {file.path} \n  --ez resumeState 0 \n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.com.emulator.fpse",
+      "name": "FPse",
+      "package": "com.emulator.fpse",
+      "packageCandidates": [
+        "com.emulator.fpse/.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.emulator.fpse/.Main \n-a android.intent.action.VIEW\n  -d {file.path} \n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.com.emulator.fpse64",
+      "name": "FPse64",
+      "package": "com.emulator.fpse64",
+      "packageCandidates": [
+        "com.emulator.fpse64/.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.emulator.fpse64/.Main \n-a android.intent.action.VIEW\n  -d {file.path} \n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.com.epsxe.ePSXe",
+      "name": "ePSXe",
+      "package": "com.epsxe.ePSXe",
+      "packageCandidates": [
+        "com.epsxe.ePSXe/.ePSXe"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.epsxe.ePSXe/.ePSXe \n -a android.intent.action.MAIN \n -e com.epsxe.ePSXe.isoName {file.path} \n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra.mednafen_psx_hw",
+      "name": "Beetle PSX HW",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_psx_hw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch/cores/mednafen_psx_hw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n -e QUITFOCUS\n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra.mednafen_psx",
+      "name": "Beetle PSX",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_psx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch/cores/mednafen_psx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n -e QUITFOCUS \n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra.duckstation",
+      "name": "DuckStation",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/duckstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/duckstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra.pcsx_rearmed",
+      "name": "PCSX ReARMed",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/pcsx_rearmed_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cbn",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".img",
+        ".m3u",
+        ".mdf",
+        ".pbp",
+        ".toc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/pcsx_rearmed_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|cbn|ccd|chd|cue|img|m3u|mdf|pbp|toc)$"
+    },
+    {
+      "id": "psx.ra.swanstation",
+      "name": "SwanStation",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/swanstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/swanstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra32.mednafen_psx_hw",
+      "name": "32 - Beetle Psx Hw (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_psx_hw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_psx_hw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n -e QUITFOCUS\n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra32.mednafen_psx",
+      "name": "32 - Beetle Psx (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_psx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_psx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n -e QUITFOCUS \n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra32.duckstation",
+      "name": "DuckStation (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/duckstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/duckstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra32.pcsx_rearmed",
+      "name": "PCSX ReARMed (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/pcsx_rearmed_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cbn",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".img",
+        ".m3u",
+        ".mdf",
+        ".pbp",
+        ".toc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/pcsx_rearmed_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|cbn|ccd|chd|cue|img|m3u|mdf|pbp|toc)$"
+    },
+    {
+      "id": "psx.ra32.swanstation",
+      "name": "SwanStation (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/swanstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/swanstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra64.mednafen_psx_hw",
+      "name": "64 - Beetle Psx Hw (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_psx_hw_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_psx_hw_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n -e QUITFOCUS\n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra64.mednafen_psx",
+      "name": "64 - Beetle Psx (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_psx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cue",
+        ".toc",
+        ".m3u",
+        ".ccd",
+        ".exe",
+        ".pbp",
+        ".chd"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n-e ROM {file.path}\n -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_psx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n -e QUITFOCUS \n --activity-clear-task\n --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:cue|toc|m3u|ccd|exe|pbp|chd)$"
+    },
+    {
+      "id": "psx.ra64.duckstation",
+      "name": "DuckStation (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/duckstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/duckstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    },
+    {
+      "id": "psx.ra64.pcsx_rearmed",
+      "name": "PCSX ReARMed (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/pcsx_rearmed_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cbn",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".img",
+        ".m3u",
+        ".mdf",
+        ".pbp",
+        ".toc"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/pcsx_rearmed_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|cbn|ccd|chd|cue|img|m3u|mdf|pbp|toc)$"
+    },
+    {
+      "id": "psx.ra64.swanstation",
+      "name": "SwanStation (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/swanstation_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cue",
+        ".ecm",
+        ".exe",
+        ".img",
+        ".iso",
+        ".m3u",
+        ".mds",
+        ".pbp",
+        ".psexe",
+        ".psf"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/swanstation_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:bin|chd|cue|ecm|exe|img|iso|m3u|mds|pbp|psexe|psf)$"
+    }
+  ]
+}

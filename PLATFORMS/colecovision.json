@@ -1,0 +1,195 @@
+{
+  "platform": {
+    "id": "colecovision",
+    "shortname": "COLECO",
+    "name": "ColecoVision",
+    "folderNames": [
+      "coleco colecovision",
+      "colecovision",
+      "coleco",
+      "coleco - colecovision"
+    ],
+    "extensions": [
+      ".7z",
+      ".bin",
+      ".cas",
+      ".col",
+      ".cv",
+      ".dsk",
+      ".m3u",
+      ".mx1",
+      ".mx2",
+      ".myv",
+      ".ri",
+      ".rom",
+      ".sc",
+      ".sg",
+      ".zip"
+    ],
+    "screenScraperId": 48,
+    "retroAchievementIds": [
+      38
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "coleco.ra.bluemsx",
+      "name": "blueMSX",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    },
+    {
+      "id": "coleco.ra.gearcoleco",
+      "name": "Gearcoleco",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/gearcoleco_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".col",
+        ".cv",
+        ".bin",
+        ".rom",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/gearcoleco_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:col|cv|bin|rom|zip)$"
+    },
+    {
+      "id": "coleco.ra64.bluemsx",
+      "name": "blueMSX (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    },
+    {
+      "id": "coleco.ra64.gearcoleco",
+      "name": "Gearcoleco (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/gearcoleco_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".col",
+        ".cv",
+        ".bin",
+        ".rom",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/gearcoleco_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:col|cv|bin|rom|zip)$"
+    },
+    {
+      "id": "coleco.ra32.bluemsx",
+      "name": "blueMSX (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".cas",
+        ".col",
+        ".dsk",
+        ".m3u",
+        ".mx1",
+        ".mx2",
+        ".ri",
+        ".rom",
+        ".sc",
+        ".sg",
+        ".zip",
+        ".7z"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/bluemsx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cas|col|dsk|m3u|mx1|mx2|ri|rom|sc|sg|zip|7z)$"
+    },
+    {
+      "id": "coleco.ra32.gearcoleco",
+      "name": "Gearcoleco (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/gearcoleco_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".col",
+        ".cv",
+        ".bin",
+        ".rom",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/gearcoleco_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:col|cv|bin|rom|zip)$"
+    }
+  ]
+}

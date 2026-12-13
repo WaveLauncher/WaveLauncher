@@ -1,0 +1,116 @@
+{
+  "platform": {
+    "id": "playstation3",
+    "shortname": "PS3",
+    "name": "PlayStation 3",
+    "folderNames": [
+      "ps3",
+      "sony playstation 3",
+      "sony - playstation 3",
+      "playstation3"
+    ],
+    "extensions": [
+      ".iso",
+      ".lnk",
+      ".ps3",
+      ".ps3dir",
+      ".ps3folder"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 59,
+    "retroAchievementIds": [48]
+  },
+  "androidEmulators": [
+    {
+      "id": "ps3.com.armsx3",
+      "name": "ARMSX3",
+      "package": "com.armsx3",
+      "packageCandidates": [
+        "com.armsx3/com.armsx2.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".chd",
+        ".cso",
+        ".cue",
+        ".dump",
+        ".elf",
+        ".gz",
+        ".img",
+        ".iso",
+        ".mdf",
+        ".nrg",
+        ".zso",
+        ".ps3",
+        ".ps3dir",
+        ".ps3folder"
+      ],
+      "requiresInternet": false,
+      "attachGameUri": false,
+      "launchArguments": "-n com.armsx3/com.armsx2.MainActivity\n --es path {file.path}\n --activity-clear-task\n --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|chd|cso|cue|dump|elf|gz|img|iso|mdf|nrg|zso|ps3|ps3dir|ps3folder)$"
+    },
+    {
+      "id": "ps3.aenu.aps3e",
+      "name": "aPS3e",
+      "package": "aenu.aps3e",
+      "packageCandidates": [
+        "aenu.aps3e/aenu.aps3e.EmulatorActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n aenu.aps3e/aenu.aps3e.EmulatorActivity\n -a aenu.intent.action.APS3E\n -e iso_uri {file.uri}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso)$"
+    },
+    {
+      "id": "ps3.aenu.aps3e.folder",
+      "name": "aPS3e (Folder Style)",
+      "package": "aenu.aps3e",
+      "packageCandidates": [
+        "aenu.aps3e/aenu.aps3e.EmulatorActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".ps3",
+        ".ps3dir",
+        ".ps3folder"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n aenu.aps3e/aenu.aps3e.EmulatorActivity\n -a aenu.intent.action.APS3E\n -e game_dir {file.path}\n",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:ps3|ps3dir|ps3folder)$"
+    },
+    {
+      "id": "ps3.net.rpcs3",
+      "name": "RPCS3",
+      "package": "net.rpcs3",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n net.rpcs3/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso)$"
+    }
+  ]
+}

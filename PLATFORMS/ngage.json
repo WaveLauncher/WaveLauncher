@@ -1,0 +1,39 @@
+{
+  "platform": {
+    "id": "ngage",
+    "shortname": "NGAGE",
+    "name": "Nokia N-Gage",
+    "folderNames": [
+      "ngage",
+      "nokia ngage",
+      "nokia - n-gage"
+    ],
+    "extensions": [
+      ".app",
+      ".blz",
+      ".sis"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 30,
+    "retroAchievementIds": [52]
+  },
+  "androidEmulators": [
+    {
+      "id": "ngage.com.github.eka2l1",
+      "name": "eka2l1",
+      "package": "com.github.eka2l1",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".json"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.github.eka2l1/.emu.EmulatorActivity\n -a android.intent.action.VIEW\n --activity-clear-task\n  --activity-clear-top\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:json)$"
+    }
+  ]
+}

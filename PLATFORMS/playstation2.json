@@ -1,0 +1,346 @@
+{
+  "platform": {
+    "id": "playstation2",
+    "shortname": "PS2",
+    "name": "PlayStation 2",
+    "folderNames": [
+      "ps2",
+      "playstation 2",
+      "sony playstation 2",
+      "sony - playstation 2",
+      "playstation2"
+    ],
+    "extensions": [
+      ".bin",
+      ".chd",
+      ".ciso",
+      ".cso",
+      ".dump",
+      ".elf",
+      ".gz",
+      ".img",
+      ".iso",
+      ".isz",
+      ".lnk",
+      ".m3u",
+      ".mdf",
+      ".ngr",
+      ".nrg",
+      ".zso"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 58,
+    "retroAchievementIds": [
+      21
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "ps2.com.armsx2",
+      "name": "ARMSX2",
+      "package": "com.armsx2",
+      "packageCandidates": [
+        "com.armsx2/.MainActivity",
+        "com.armsx2/.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".m3u"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.armsx2/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|ciso|img|m3u)$"
+    },
+    {
+      "id": "ps2.com.armsx2.refresh",
+      "name": "ARMSX2",
+      "package": "com.armsx2",
+      "packageCandidates": [
+        "com.armsx2/.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".m3u"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.armsx2/.Main\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|ciso|img|m3u)$"
+    },
+    {
+      "id": "ps2.com.virtualapplications.play",
+      "name": "Play!",
+      "package": "com.virtualapplications.play",
+      "packageCandidates": [
+        "com.virtualapplications.play/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".cso",
+        ".bin",
+        ".img",
+        ".chd",
+        ".gz",
+        ".zip",
+        ".7z",
+        ".pkg"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.virtualapplications.play/.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|cso|bin|img|chd|gz|zip|7z|pkg)$"
+    },
+    {
+      "id": "ps2.xyz.aethersx2.android",
+      "name": "AetherSX2 / NetherSX2",
+      "package": "xyz.aethersx2.android",
+      "packageCandidates": [
+        "xyz.aethersx2.android/.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".mdf",
+        ".m3u",
+        ".cso",
+        ".bin"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n xyz.aethersx2.android/.EmulationActivity\n -a android.intent.action.MAIN\n -e bootPath {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|m3u|cso)$"
+    },
+    {
+      "id": "ps2.xyz.aethersx2.custom",
+      "name": "AetherSX2 Turnip",
+      "package": "xyz.aethersx2.custom",
+      "packageCandidates": [
+        "xyz.aethersx2.custom/.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".m3u",
+        ".cso",
+        ".bin"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n xyz.aethersx2.custom/.EmulationActivity\n -a android.intent.action.MAIN\n -e bootPath {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|m3u|cso)$"
+    },
+    {
+      "id": "ps2.come.nanodata.armsx2",
+      "name": "ARMSX2",
+      "package": "come.nanodata.armsx2",
+      "packageCandidates": [
+        "come.nanodata.armsx2/kr.co.iefriends.pcsx2.MainActivity",
+        "come.nanodata.armsx2/com.armsx2.Main"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".m3u"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n come.nanodata.armsx2/kr.co.iefriends.pcsx2.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|ciso|img|m3u)$"
+    },
+    {
+      "id": "ps2.com.nanodata.armsx2.debug",
+      "name": "ARMSX2 (Nightly)",
+      "package": "com.armsx2.nightly",
+      "packageCandidates": [
+        "com.armsx2.nightly/com.armsx2.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".m3u"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.armsx2.nightly/com.armsx2.MainActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|ciso|img|m3u)$"
+    },
+    {
+      "id": "ps2.xyz.aethersx2.tturnip",
+      "name": "NetherSX2 Turnip",
+      "package": "xyz.aethersx2.tturnip",
+      "packageCandidates": [
+        "xyz.aethersx2.tturnip/xyz.aethersx2.android.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".mdf",
+        ".m3u",
+        ".cso",
+        ".bin"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n xyz.aethersx2.tturnip/xyz.aethersx2.android.EmulationActivity\n -a android.intent.action.MAIN\n -e bootPath {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|m3u|cso)$"
+    },
+    {
+      "id": "ps2.xyz.aethersx2.cturnip",
+      "name": "NetherSX2 Turnip (Classic)",
+      "package": "xyz.aethersx2.cturnip",
+      "packageCandidates": [
+        "xyz.aethersx2.cturnip/xyz.aethersx2.android.EmulationActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".gz",
+        ".mdf",
+        ".m3u",
+        ".cso",
+        ".bin"
+      ],
+      "requiresInternet": false,
+      "launchArguments": " -n xyz.aethersx2.cturnip/xyz.aethersx2.android.EmulationActivity\n -a android.intent.action.MAIN\n -e bootPath {file.uri}\n --activity-clear-task \n --activity-clear-top \n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|gz|mdf|bin|m3u|cso)$"
+    },
+    {
+      "id": "ps2.com.sbro.emucorex",
+      "name": "EmuCoreX",
+      "package": "com.sbro.emucorex",
+      "packageCandidates": [
+        "com.sbro.emucorex/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".chd",
+        ".bin",
+        ".m3u"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.sbro.emucorex/.MainActivity\n -a com.sbro.emucorex.action.LAUNCH_GAME\n --es com.sbro.emucorex.extra.GAME_PATH {file.uri}\n --activity-clear-task\n --activity-clear-top\n ",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|chd|bin|m3u)$"
+    },
+    {
+      "id": "ps2.ra.play",
+      "name": "Play!",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/play_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cso",
+        ".elf",
+        ".iso",
+        ".isz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/play_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|cso|elf|iso|isz)$"
+    },
+    {
+      "id": "ps2.ra32.play",
+      "name": "Play! (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/play_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cso",
+        ".elf",
+        ".iso",
+        ".isz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/play_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|cso|elf|iso|isz)$"
+    },
+    {
+      "id": "ps2.ra64.play",
+      "name": "Play! (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/play_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".bin",
+        ".cso",
+        ".elf",
+        ".iso",
+        ".isz"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/play_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:bin|cso|elf|iso|isz)$"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "platform": {
+    "id": "xbox",
+    "shortname": "XBOX",
+    "name": "Xbox",
+    "folderNames": [
+      "microsoft xbox",
+      "xbox",
+      "microsoft - xbox"
+    ],
+    "extensions": [
+      ".iso",
+      ".xbe",
+      ".xiso"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 32,
+    "retroAchievementIds": [22]
+  },
+  "androidEmulators": [
+    {
+      "id": "xbox.com.izzy2lost.x1box",
+      "name": "X1 Box",
+      "package": "com.izzy2lost.x1box",
+      "packageCandidates": [
+        "com.izzy2lost.x1box/.LauncherActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xiso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.izzy2lost.x1box/com.izzy2lost.x1box.LauncherActivity\n -a android.intent.action.VIEW\n -e AutoStartFile {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*).(?:iso|xiso|xboe|dotno)$"
+    },
+    {
+      "id": "xbox.com.rfandango.haku_x",
+      "name": "hakuX",
+      "package": "com.rfandango.haku_x",
+      "packageCandidates": [
+        "com.rfandango.haku_x/.LauncherActivity",
+        "com.rfandango.haku_x/.MainActivity"
+      ],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xiso"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.rfandango.haku_x/.LauncherActivity\n -d {file.uri}",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xiso)$"
+    }
+  ]
+}

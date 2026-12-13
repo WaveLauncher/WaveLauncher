@@ -1,0 +1,103 @@
+{
+  "platform": {
+    "id": "pcfx",
+    "shortname": "PCFX",
+    "name": "NEC PC-FX",
+    "folderNames": [
+      "nec pc-fx",
+      "pcfx",
+      "nec - pc-fx"
+    ],
+    "extensions": [
+      ".7z",
+      ".ccd",
+      ".chd",
+      ".cue",
+      ".m3u",
+      ".toc",
+      ".zip"
+    ],
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "screenScraperId": 72,
+    "retroAchievementIds": [
+      43
+    ]
+  },
+  "androidEmulators": [
+    {
+      "id": "pcfx.ra.mednafen_pcfx",
+      "name": "Beetle PC-FX",
+      "package": "com.retroarch",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch/cores/mednafen_pcfx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".toc",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch/cores/mednafen_pcfx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch\n  -e APK /data/app/com.retroarch-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|ccd|chd|cue|m3u|toc|zip)$"
+    },
+    {
+      "id": "pcfx.ra64.mednafen_pcfx",
+      "name": "Beetle PC-FX (64 Bit)",
+      "package": "com.retroarch.aarch64",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.aarch64/cores/mednafen_pcfx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".toc",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mednafen_pcfx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.aarch64\n  -e APK /data/app/com.retroarch.aarch64-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|ccd|chd|cue|m3u|toc|zip)$"
+    },
+    {
+      "id": "pcfx.ra32.mednafen_pcfx",
+      "name": "Beetle PC-FX (32 Bit)",
+      "package": "com.retroarch.ra32",
+      "packageCandidates": [],
+      "corePaths": [
+        "/data/data/com.retroarch.ra32/cores/mednafen_pcfx_libretro_android.so"
+      ],
+      "host": "android",
+      "extensions": [
+        ".7z",
+        ".ccd",
+        ".chd",
+        ".cue",
+        ".m3u",
+        ".toc",
+        ".zip"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n com.retroarch.ra32/com.retroarch.browser.retroactivity.RetroActivityFuture\n  -e ROM {file.path}\n  -e LIBRETRO /data/data/com.retroarch.ra32/cores/mednafen_pcfx_libretro_android.so\n  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.ra32/files/retroarch.cfg\n  -e IME com.android.inputmethod.latin/.LatinIME\n  -e DATADIR /data/data/com.retroarch.ra32\n  -e APK /data/app/com.retroarch.ra32-1/base.apk\n  -e SDCARD /storage/emulated/0\n  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.ra32/files\n  --activity-clear-task\n  --activity-clear-top",
+      "launchTemplate": "",
+      "killPackageProcesses": true,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:7z|ccd|chd|cue|m3u|toc|zip)$"
+    }
+  ]
+}
