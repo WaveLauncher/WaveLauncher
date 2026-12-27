@@ -17,7 +17,9 @@
       ".zip"
     ],
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
-    "retroAchievementIds": [37]
+    "retroAchievementIds": [
+      43
+    ]
   },
   "androidEmulators": [
     {

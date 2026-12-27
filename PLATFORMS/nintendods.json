@@ -69,6 +69,16 @@
       "acceptedFilenameRegex": "^(.*)\\.(?:nds|zip|7z)$"
     },
     {
+      "id": "nds.com.nireves333.melonmix",
+      "name": "KH Melon Mix",
+      "package": "com.nireves333.melonmix",
+      "host": "android",
+      "extensions": [".nds", ".zip", ".7z"],
+      "launchArguments": "-n com.nireves333.melonmix/me.magnum.melonds.ui.emulator.EmulatorActivity\n -a com.nireves333.melonmix.LAUNCH_ROM\n -e uri {file.uri}",
+      "killPackageProcesses": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:nds|zip|7z)$"
+    },
+    {
       "id": "nds.me.magnum.melondualds",
       "name": "WatermelonDS",
       "package": "me.magnum.melondualds",

@@ -15,6 +15,8 @@
       ".7z",
       ".app",
       ".axf",
+      ".bcci",
+      ".bcxi",
       ".cci",
       ".cia",
       ".cxi",
@@ -22,13 +24,14 @@
       ".lnk",
       ".z3dsx",
       ".zcci",
+      ".zcia",
       ".zcxi",
       ".zip"
     ],
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "screenScraperId": 17,
     "retroAchievementIds": [
-      82
+      62
     ]
   },
   "androidEmulators": [
@@ -42,6 +45,8 @@
       "extensions": [
         ".3ds",
         ".app",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".zcci",
@@ -52,7 +57,7 @@
       "launchTemplate": "",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|bcci|bcxi|cci|cxi|zcci|zcxi|cia)$"
     },
     {
       "id": "3ds.azaharnew",
@@ -64,6 +69,8 @@
       "extensions": [
         ".3ds",
         ".app",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".zcci",
@@ -74,7 +81,7 @@
       "launchTemplate": "",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|bcci|bcxi|cci|cxi|zcci|zcxi|cia)$"
     },
     {
       "id": "3ds.io.github.rfandango.azahar",
@@ -86,6 +93,8 @@
       "extensions": [
         ".3ds",
         ".app",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".zcci",
@@ -96,7 +105,7 @@
       "launchTemplate": "",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|bcci|bcxi|cci|cxi|zcci|zcxi|cia)$"
     },
     {
       "id": "3ds.azahar.debug",
@@ -108,6 +117,8 @@
       "extensions": [
         ".3ds",
         ".app",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".zcci",
@@ -118,7 +129,7 @@
       "launchTemplate": "",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|cci|cxi|zcci|zcxi|cia)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|app|bcci|bcxi|cci|cxi|zcci|zcxi|cia)$"
     },
     {
       "id": "3ds.io.github.borked3ds.android",
@@ -470,6 +481,8 @@
         ".3dsx",
         ".app",
         ".axf",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".elf"
@@ -479,7 +492,7 @@
       "launchTemplate": "",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|bcci|bcxi|cci|cxi|elf)$"
     },
     {
       "id": "3ds.ra32.citra2018",
@@ -595,6 +608,8 @@
         ".3dsx",
         ".app",
         ".axf",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".elf"
@@ -604,7 +619,7 @@
       "launchTemplate": "",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|bcci|bcxi|cci|cxi|elf)$"
     },
     {
       "id": "3ds.ra64.citra2018",
@@ -743,6 +758,8 @@
         ".3dsx",
         ".app",
         ".axf",
+        ".bcci",
+        ".bcxi",
         ".cci",
         ".cxi",
         ".elf"
@@ -752,7 +769,33 @@
       "launchTemplate": "",
       "killPackageProcesses": true,
       "killPackageProcessesWarning": true,
-      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|cci|cxi|elf)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|3dsx|app|axf|bcci|bcxi|cci|cxi|elf)$"
+    },
+    {
+      "id": "3ds.thread3d",
+      "name": "Thread3D",
+      "package": "org.thread3d.app",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".3ds",
+        ".cci",
+        ".cxi",
+        ".app",
+        ".cia",
+        ".3dsx",
+        ".zcci",
+        ".zcxi",
+        ".zcia",
+        ".z3dsx"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n org.thread3d.app/.LaunchActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": true,
+      "acceptedFilenameRegex": "^(.*)\\.(?:3ds|cci|cxi|app|cia|3dsx|zcci|zcxi|zcia|z3dsx)$"
     }
   ]
 }

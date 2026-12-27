@@ -11,7 +11,10 @@
       ".uze",
       ".zip"
     ],
-    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "retroAchievementIds": [
+      80
+    ]
   },
   "androidEmulators": [
     {

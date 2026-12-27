@@ -13,7 +13,10 @@
       ".wasm",
       ".zip"
     ],
-    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "retroAchievementIds": [
+      72
+    ]
   },
   "androidEmulators": [
     {

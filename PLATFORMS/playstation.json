@@ -43,7 +43,7 @@
   "androidEmulators": [
     {
       "id": "psx.com.github.stenzek.duckstation",
-      "name": "Duckstation",
+      "name": "DuckStation (Legacy)",
       "package": "com.github.stenzek.duckstation",
       "packageCandidates": [
         "com.github.stenzek.duckstation/.EmulationActivity"
@@ -98,7 +98,7 @@
     },
     {
       "id": "psx.com.github.stenzek.duckstation.legacy",
-      "name": "Duckstation Legacy",
+      "name": "DuckStation (Legacy)",
       "package": "com.github.stenzek.duckstation",
       "packageCandidates": [
         "com.github.stenzek.duckstation/.EmulationActivity"
