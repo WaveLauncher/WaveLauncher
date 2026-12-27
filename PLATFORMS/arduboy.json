@@ -13,6 +13,9 @@
       ".arduboy",
       ".hex",
       ".zip"
+    ],
+    "retroAchievementIds": [
+      71
     ]
   },
   "androidEmulators": [

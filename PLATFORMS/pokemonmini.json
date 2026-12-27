@@ -13,7 +13,10 @@
     "extensions": [
       ".min"
     ],
-    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "retroAchievementIds": [
+      24
+    ]
   },
   "androidEmulators": [
     {

@@ -18,7 +18,9 @@
     ],
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "screenScraperId": 59,
-    "retroAchievementIds": [48]
+    "retroAchievementIds": [
+      82
+    ]
   },
   "androidEmulators": [
     {

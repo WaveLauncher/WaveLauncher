@@ -24,10 +24,20 @@
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "screenScraperId": 61,
     "retroAchievementIds": [
-      34
+      41
     ]
   },
   "androidEmulators": [
+    {
+      "id": "psp.org.ppsspp.ppssppduo",
+      "name": "PPSSPP Duo",
+      "package": "org.ppsspp.ppssppduo",
+      "host": "android",
+      "extensions": [".cso", ".chd", ".elf", ".iso", ".pbp", ".prx"],
+      "launchArguments": "-n org.ppsspp.ppssppduo/org.ppsspp.ppsspp.PpssppActivity\n -a android.intent.action.VIEW\n -c android.intent.category.DEFAULT\n -d {file.uri}\n -t application/octet-stream",
+      "killPackageProcesses": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:cso|chd|elf|iso|pbp|prx)$"
+    },
     {
       "id": "psp.org.ppsspp.ppsspp",
       "name": "PPSSPP",

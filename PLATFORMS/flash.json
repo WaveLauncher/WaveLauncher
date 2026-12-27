@@ -10,6 +10,7 @@
     ],
     "extensions": [
       ".ruf",
+      ".spl",
       ".swf"
     ]
   },
@@ -17,21 +18,22 @@
     {
       "id": "flash.standalone.ruffle",
       "name": "Ruffle",
-      "package": "rs.ruffle.ruffle",
+      "package": "rs.ruffle",
       "packageCandidates": [
-        "rs.ruffle.ruffle/.MainActivity"
+        "rs.ruffle/.PlayerActivity"
       ],
       "corePaths": [],
       "host": "android",
       "extensions": [
+        ".spl",
         ".swf"
       ],
       "requiresInternet": false,
-      "launchArguments": "-n rs.ruffle.ruffle/.MainActivity -a android.intent.action.VIEW -d {file.path}",
+      "launchArguments": "-n rs.ruffle/.PlayerActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n -t application/octet-stream",
       "launchTemplate": "",
       "killPackageProcesses": false,
       "killPackageProcessesWarning": false,
-      "acceptedFilenameRegex": "^(.*)\\.(?:swf)$"
+      "acceptedFilenameRegex": "^(.*)\\.(?:swf|spl)$"
     },
     {
       "id": "flash.standalone.swfplayer",

@@ -32,7 +32,10 @@
       ".sms",
       ".zip"
     ],
-    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$"
+    "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
+    "retroAchievementIds": [
+      11
+    ]
   },
   "androidEmulators": [
     {

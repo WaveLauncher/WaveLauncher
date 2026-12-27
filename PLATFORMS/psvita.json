@@ -4,11 +4,20 @@
     "shortname": "PSVITA",
     "name": "PlayStation Vita",
     "folderNames": [
-      "psvita",
-      "sony playstation vita",
-      "sony ps vita",
-      "sony - playstation vita",
-      "psv"
+    "psvita",
+    "ps vita",
+    "ps-vita",
+    "ps_vita",
+    "playstation vita",
+    "playstation-vita",
+    "playstation_vita",
+    "playstationvita",
+    "sony playstation vita",
+    "sony playstationvita",
+    "sony ps vita",
+    "sony - playstation vita",
+    "sony - ps vita",
+    "psv"
     ],
     "extensions": [
       ".dpt",
@@ -16,12 +25,12 @@
     ],
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "screenScraperId": 62,
-    "retroAchievementIds": [35]
+    "retroAchievementIds": []
   },
 "androidEmulators": [
     {
       "id": "psv.vita3k",
-      "name": "Vita3k",
+      "name": "Vita3K",
       "package": "org.vita3k.emulator",
       "packageCandidates": [],
       "corePaths": [],
@@ -40,7 +49,7 @@
     },
     {
       "id": "psv.vita3k.zx",
-      "name": "Vita3k ZX",
+      "name": "Vita3K ZX",
       "package": "org.vita3k.emulator.ikhoeyZX",
       "packageCandidates": [],
       "corePaths": [],

@@ -23,7 +23,9 @@
       ".zip"
     ],
     "screenScraperId": 171,
-    "retroAchievementIds": [51]
+    "retroAchievementIds": [
+      77
+    ]
   },
   "androidEmulators": [
     {

@@ -11,7 +11,10 @@
     "extensions": [
       ".iso",
       ".xbe",
-      ".xiso"
+      ".xiso",
+      ".cci",
+      ".chd",
+      ".cso"
     ],
     "acceptedFilenameRegex": "^(?!(?:\\._|\\.).*).*$",
     "screenScraperId": 32,
@@ -58,6 +61,28 @@
       "killPackageProcesses": false,
       "killPackageProcessesWarning": true,
       "acceptedFilenameRegex": "^(.*)\\.(?:iso|xiso)$"
+    },
+    {
+      "id": "xbox.io.github.wannamingo.boxforever",
+      "name": "BoxForever",
+      "package": "io.github.wannamingo.boxforever",
+      "packageCandidates": [],
+      "corePaths": [],
+      "host": "android",
+      "extensions": [
+        ".iso",
+        ".xiso",
+        ".cci",
+        ".chd",
+        ".cso",
+        ".xbe"
+      ],
+      "requiresInternet": false,
+      "launchArguments": "-n io.github.wannamingo.boxforever/com.rfandango.haku_x.LauncherActivity\n -a android.intent.action.VIEW\n -d {file.uri}\n -t application/octet-stream",
+      "launchTemplate": "",
+      "killPackageProcesses": false,
+      "killPackageProcessesWarning": false,
+      "acceptedFilenameRegex": "^(.*)\\.(?:iso|xiso|cci|chd|cso|xbe)$"
     }
   ]
 }
